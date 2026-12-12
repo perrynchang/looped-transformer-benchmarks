@@ -1,0 +1,230 @@
+{
+  "archive_sha256": "fe93d4a4ae14d9ec97c2d3ca130983d9dcdd37fe833b7c3560181301b5ab8916",
+  "first_24_updates": [
+    {
+      "step": "1",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "16384",
+      "qa_tokens_seen": "65536",
+      "bio_sample_sha256": "82996fd860306d42d438c8641119188665c0658f2ded68894b35d3d2ce991695",
+      "qa_sample_sha256": "c0d3b6fe90e532c92aa71796b7c15697ab807af7c53cd6c768d4a8f8e79a4a96"
+    },
+    {
+      "step": "2",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "32768",
+      "qa_tokens_seen": "131072",
+      "bio_sample_sha256": "284567c5b3015208de1763ded0d51aeec979656554405acb939daf287b2fa085",
+      "qa_sample_sha256": "fb71b7450155fb65fd2a731085e062a86975fe9b19482b22f70e79147150ed1d"
+    },
+    {
+      "step": "3",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "49152",
+      "qa_tokens_seen": "196608",
+      "bio_sample_sha256": "fb63eb14ff4c7be7a7b62b012ccab077bbc7c9d8b70ad21552ec8847865c8d80",
+      "qa_sample_sha256": "238b637ec27d175e5578aedf255283a2a9bf5b58cb25e36b84edbae5b100b2c2"
+    },
+    {
+      "step": "4",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "65536",
+      "qa_tokens_seen": "262144",
+      "bio_sample_sha256": "9366b4e5754a2f7926e49eedbf3be1dccadca7792a0b4e18a2be71eeb4ca2b6c",
+      "qa_sample_sha256": "be92b21fc94b6da50c11667c6d4a8c394b07ee2b33b68577d8e6f5f0a9291f4a"
+    },
+    {
+      "step": "5",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "81920",
+      "qa_tokens_seen": "327680",
+      "bio_sample_sha256": "690c1f0dd8966f3a0c7994045fa6f37bae92ca6fe51c2531e2a82ca26be90708",
+      "qa_sample_sha256": "56af9d8cde81a4fd2bd77783071c3d3f4d61352c4c37bd120924f8032a991fab"
+    },
+    {
+      "step": "6",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "98304",
+      "qa_tokens_seen": "393216",
+      "bio_sample_sha256": "5bf87ec41068148449baf747483b60262c3042a59346c69db038d49416eead23",
+      "qa_sample_sha256": "d1d8a2b6d208dac1adb78507b52d35a94a75369a94ff4c7085010939f37a6860"
+    },
+    {
+      "step": "7",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "114688",
+      "qa_tokens_seen": "458752",
+      "bio_sample_sha256": "e868d3908b221c89f6bfcf9ebb459ba8f60d436b4271e8ab9237498bd25cd293",
+      "qa_sample_sha256": "5df1761032f0db6da7657d9a81c00f28ff34cf17e58ce769cd9972d12c50425c"
+    },
+    {
+      "step": "8",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "131072",
+      "qa_tokens_seen": "524288",
+      "bio_sample_sha256": "7e7c781d3a36a64e5a06cd553aa9297d63340e4ae9131eda932c93173565469a",
+      "qa_sample_sha256": "547f0ed0ba5a3dbe471a3566705ddcaa293d2551934d458185d74d76a9b0b939"
+    },
+    {
+      "step": "9",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "147456",
+      "qa_tokens_seen": "589824",
+      "bio_sample_sha256": "7ee47d9b3c36c3e258df4082deb988c8a82d35665be7c4f9b541397e89d8acbc",
+      "qa_sample_sha256": "c7240a430acd71cc6e7a34ec547aac997788caa60231d0f98709e1ffadb22c26"
+    },
+    {
+      "step": "10",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "163840",
+      "qa_tokens_seen": "655360",
+      "bio_sample_sha256": "9cc5744fe18c2d1fbe296882022892a0667ee8c6da7e0c7fe25a51852a2b4d41",
+      "qa_sample_sha256": "7465194e46157cd6febeea042fc6bf56183d39e99555e2b8fe0bf1647523a607"
+    },
+    {
+      "step": "11",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "180224",
+      "qa_tokens_seen": "720896",
+      "bio_sample_sha256": "684d70415aa2ae9e4dfdddef84207608067403958e67d2171f9f8775f9bc40d2",
+      "qa_sample_sha256": "9fa5657ea227293a3e7301d6797376215e4f53fcc12692ff7702653fae0be5d0"
+    },
+    {
+      "step": "12",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "196608",
+      "qa_tokens_seen": "786432",
+      "bio_sample_sha256": "9bcf440b83e0f0b216323be6f001c0b67f5da09f8074cad1bbd0abbef7a7a916",
+      "qa_sample_sha256": "6a2b0d66ac4ff6e8c5c82c70c9ba1310aa00b1f14f7d5d2ac6d61486977db513"
+    },
+    {
+      "step": "13",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "212992",
+      "qa_tokens_seen": "851968",
+      "bio_sample_sha256": "15b91e4f5e29c8ca37c8a96da669fa9b4fbf18ba2704a64d9e9d63b4a50438cf",
+      "qa_sample_sha256": "3709a3effb9f4313a237f5af6403b4d19fa1f6bd8df9e2e3caf748e76e2dce95"
+    },
+    {
+      "step": "14",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "229376",
+      "qa_tokens_seen": "917504",
+      "bio_sample_sha256": "340b08e3ebad1e5d94d8cacf9d75aa4fd9c2a9e22cc68c33bcc86df1a9301769",
+      "qa_sample_sha256": "11b48ecce4ae334d2108be175634010017b293491ff67bcc00600d5fc74f83c9"
+    },
+    {
+      "step": "15",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "245760",
+      "qa_tokens_seen": "983040",
+      "bio_sample_sha256": "926121ad9fffc3bacbfa5bd10d18528340b146897683d3108005a366daf88da8",
+      "qa_sample_sha256": "1e9928e1d70dd4f2e3ada65fe1339a4980c94c8eb63055a1e01ba1e273826150"
+    },
+    {
+      "step": "16",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "262144",
+      "qa_tokens_seen": "1048576",
+      "bio_sample_sha256": "32e2d461a960cd6c177282e72c309c1aabde404b3f720b1efc1ee104d9919294",
+      "qa_sample_sha256": "e5623f538a5f93be1903ead48dd2a2ace4dfe9b456f3f394f93c2dabba99edda"
+    },
+    {
+      "step": "17",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "278528",
+      "qa_tokens_seen": "1114112",
+      "bio_sample_sha256": "251ed98f82004183033ae8d714f91b422096b327f0bbe79d738da8515ebac5de",
+      "qa_sample_sha256": "fcf54b47f6832bbba8c71cf1132abb59b6169d2354cee21f444c38f79a47b235"
+    },
+    {
+      "step": "18",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "294912",
+      "qa_tokens_seen": "1179648",
+      "bio_sample_sha256": "abbd479179fe24ecd6c33a7078f557ba64b5186e8f8bab0ccbbdf3fd49165bdb",
+      "qa_sample_sha256": "04668d8b7bf674c5db57ebebd12815495e8be824712124105aa8490bdf3eba58"
+    },
+    {
+      "step": "19",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "311296",
+      "qa_tokens_seen": "1245184",
+      "bio_sample_sha256": "8a4470f76c2fb66a1dd8c814ded0eef53146c3fc843994a2f5e98f89723033cd",
+      "qa_sample_sha256": "3396c89525260aa201a503371ceca5499dd809ca029318a81b6d002bdd550275"
+    },
+    {
+      "step": "20",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "327680",
+      "qa_tokens_seen": "1310720",
+      "bio_sample_sha256": "3b56f702e64ae921be2011b0424058d457f6948559634331faa83bb07a5384a8",
+      "qa_sample_sha256": "8ad5fbc45f096cd9506f64c2a175c25a6fe797de7114d2d90b7ddb6ea5cd33c6"
+    },
+    {
+      "step": "21",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "344064",
+      "qa_tokens_seen": "1376256",
+      "bio_sample_sha256": "573223fd259014df091bce45da1de87a4b713f8649085ba27c24cd99bbff2294",
+      "qa_sample_sha256": "0186255f6a1514f34cdfbb0405cda18e49f4a26dbbf8c44b0d4bb29356aced01"
+    },
+    {
+      "step": "22",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "360448",
+      "qa_tokens_seen": "1441792",
+      "bio_sample_sha256": "93945a52839e7f456fd0446958301b1cec755cdc83fcb3fa120d23f476fad21c",
+      "qa_sample_sha256": "54a0757eb49bbe68c17fc93b65945931b682f950984f9b24bb7670ee822b7415"
+    },
+    {
+      "step": "23",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "376832",
+      "qa_tokens_seen": "1507328",
+      "bio_sample_sha256": "5c5d81d0962bc3be07d9ecc50b1d632f50bc7b86f40f2e817d920f60001388ff",
+      "qa_sample_sha256": "2b46adad619dfe584f91a4a886c3b0c01aeb4d5f116470f3e6a28263115c9768"
+    },
+    {
+      "step": "24",
+      "bio_tokens": "16384",
+      "qa_tokens": "65536",
+      "bio_tokens_seen": "393216",
+      "qa_tokens_seen": "1572864",
+      "bio_sample_sha256": "cfc2c5e2648ec3726663863956a29a5867d46d140318840f515f777065e070f6",
+      "qa_sample_sha256": "c641cb637759b4241dd8c63118e0bd5622da3438dc345bfb1847d25fc5f037de"
+    }
+  ],
+  "final_update": {
+    "step": "37384",
+    "bio_tokens": "16384",
+    "qa_tokens": "65536",
+    "bio_tokens_seen": "612499456",
+    "qa_tokens_seen": "2449997824",
+    "bio_sample_sha256": "b88582d73051f01f6f648e713c1ade0dc1cf24159239fa5a5ab18efd8e0bb3d8",
+    "qa_sample_sha256": "a6bb57287e1685bcf98de5ce6d6e1c45b504f5157855f94fcadb02eb7fc3f9a3"
+  }
+}

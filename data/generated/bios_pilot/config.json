@@ -1,0 +1,9 @@
+{
+  "fullname_every_sentence": false,
+  "num_people": 10000,
+  "permute_sentences": true,
+  "qa_train_fraction": 0.5,
+  "qa_validation_fraction": 0.1,
+  "seed": 4910,
+  "variants_per_person": 5
+}

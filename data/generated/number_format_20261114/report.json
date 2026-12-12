@@ -1,0 +1,86 @@
+{
+  "formats": {
+    "digits": {
+      "development": {
+        "max_input_tokens": 53,
+        "max_target_tokens": 5,
+        "records": 12288
+      },
+      "fit": {
+        "max_input_tokens": 53,
+        "max_target_tokens": 5,
+        "records": 512
+      },
+      "sample_batches": {
+        "1": {
+          "semantic": "af7858c0d8c843a11bfe7fba0528887bc370a33fe0c71c9e3b625c8c8a140d29",
+          "tokens": "5b8e7c2df070629e95d6b327746cfd3b4f8e0162a3f4ea15b3c27d517888d1a1"
+        },
+        "10000": {
+          "semantic": "807e14fec68e617ec91320374a1d2a95467a25c48a44e7d5abefe9a3e82dd959",
+          "tokens": "e4c56291e691cd7c9c1cfdd5bdcd978dff4d08d8f86a29725884864274ef3a2b"
+        },
+        "10001": {
+          "semantic": "261b1565277bb6e8c2a546aa68e4a41a9fe8a6cc458b38e46fbbc297de928547",
+          "tokens": "9bf1bcaa46546e37f766245b0a22b5b6cb75f6dcf2ce1188f6bc47eb2cae969f"
+        },
+        "2": {
+          "semantic": "6cef407b8bbf50f4e0807631433d88831bc3e3180b28c1e03f096700345701b9",
+          "tokens": "0f7979b1c78da4a3e88c54a20d4dbe1d9e3ffd38370e84b646729d88e07635a3"
+        },
+        "25000": {
+          "semantic": "f50bf531dbf0a9a320200bc4bd942211c7e0e76e4cae961713564365072b92cf",
+          "tokens": "2389ef9426e2d60b6e0bac0aa9d8cd17103f11ff801274b4d16cfddea0712021"
+        },
+        "50000": {
+          "semantic": "c9e5c23b3ae6a1ff6f848e369533e6574eaaeea4026e9510f97e76857e2f7496",
+          "tokens": "c0fbe58b19cca6d66c498c4b6889b4023abd3f5b354e8357f4ca5b5b5f2d72c4"
+        }
+      }
+    },
+    "plain": {
+      "development": {
+        "max_input_tokens": 42,
+        "max_target_tokens": 4,
+        "records": 12288
+      },
+      "fit": {
+        "max_input_tokens": 42,
+        "max_target_tokens": 3,
+        "records": 512
+      },
+      "sample_batches": {
+        "1": {
+          "semantic": "af7858c0d8c843a11bfe7fba0528887bc370a33fe0c71c9e3b625c8c8a140d29",
+          "tokens": "f78d0903ffa18e47ca1e01cbca7d122c3a28c9f5f6a57101df582a0024cebdb0"
+        },
+        "10000": {
+          "semantic": "807e14fec68e617ec91320374a1d2a95467a25c48a44e7d5abefe9a3e82dd959",
+          "tokens": "edbae8e6e9cefdab023805ad65b4766fe55551e9271f1b46e18e7f633a4067cb"
+        },
+        "10001": {
+          "semantic": "261b1565277bb6e8c2a546aa68e4a41a9fe8a6cc458b38e46fbbc297de928547",
+          "tokens": "aed7e4d746c5bdf83c3748f4db4204068466f11ab06f1770e75946b5b44d0590"
+        },
+        "2": {
+          "semantic": "6cef407b8bbf50f4e0807631433d88831bc3e3180b28c1e03f096700345701b9",
+          "tokens": "429553251105b815f4fdf16cf4f5452a66add0096dd73db3dc0437ba5a9424fa"
+        },
+        "25000": {
+          "semantic": "f50bf531dbf0a9a320200bc4bd942211c7e0e76e4cae961713564365072b92cf",
+          "tokens": "aa32405fd4465d7448681f4ef03edc2ac7ed4e5fc148cd3620b03536d03fe59c"
+        },
+        "50000": {
+          "semantic": "c9e5c23b3ae6a1ff6f848e369533e6574eaaeea4026e9510f97e76857e2f7496",
+          "tokens": "dd6f81511112429215849f21a72df1910c46a51859d64d3b737fbf8f4ffcc934"
+        }
+      }
+    }
+  },
+  "groups": {
+    "development": 12288,
+    "fit": 512
+  },
+  "status": "passed",
+  "test_evaluated": false
+}

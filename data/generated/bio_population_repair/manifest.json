@@ -1,0 +1,36 @@
+{
+  "files": {
+    "report.json": {
+      "bytes": 122072,
+      "sha256": "7844b478174b2771e5b7aa0a88c8f362d6a03ebf4f2aa9a723f7e5ad27745097"
+    }
+  },
+  "source_sha256": {
+    "data/generated/bio_addition_repair/calibration.jsonl": "32f682752b3573f83222edc9ce459d0c90aee3da963916a60dc1e6029c39f60a",
+    "data/generated/bio_addition_repair/fit.jsonl": "24c71b6d8c1f7662d4fe004f27ab3f01d234ce651072fc2040511c48d47b8bf1",
+    "data/generated/bio_addition_repair/manifest.json": "7b07400aa030ea735cc256d744da39faed31eff5af34fb6cb5fd1f348a26ba59",
+    "data/generated/bio_addition_repair/qa_validation.jsonl": "114fe3379bc069ea83324ad9a11bff1b2550d864512b91890aadf4e20303f820",
+    "data/generated/bio_addition_repair/report.json": "02ad54d26e78fc138520d46bb5c0a9d642e6d14bad3881ca3164120c4cfac798",
+    "data/generated/bio_addition_repair/validation.jsonl": "ee7942445924825a37b4744627adf7b87f0b7e7ce24389c2962ead65f9b770f0",
+    "data/generated/bios_pilot/biographies.jsonl": "d55fdea844f1224ed8d3f916b261f6c380e1d59ec82aa815930a09516c464bb3",
+    "data/generated/bios_pilot/config.json": "508c3a60013f7f1f0c32e73dd11701d4a289d3c8b970dbb8d3fed7a09b2c55a8",
+    "data/generated/bios_pilot/entities.jsonl": "f259cab22c56a1020d8d2e1974586e392fbeecc0e96437572e7ed8429934f0ae",
+    "data/generated/bios_pilot/manifest.json": "318afca9bd88c0884dc68de96c5501afc24e68a21fe3cdb6177a0758b66ea148",
+    "data/generated/bios_pilot/qa_train.jsonl": "b1f7354a70b4d092282c8ce534e9f32a1d00c2d4cef446df255d0f9d7c35353b",
+    "data/generated/bios_pilot/qa_validation.jsonl": "c96d0227358c9635f46fa57071e9e1781b24e254d0f5dc0c5b837ecb5b558fd4",
+    "data/generated/bios_pilot/splits.json": "168446dd7827d3f9180439c72d8bab47af63c6636ba26c77211d6f97cb665a46",
+    "data/generated/tokenized_pilot/biographies.loss_start.bin": "4cbbd9be0cba685835755f827758705db5a413c5494c34262cd25946a73e7582",
+    "data/generated/tokenized_pilot/biographies.offsets.bin": "3c205d99b6efa76da027d514320cb52dcdc2290a9456d57c528f01c3d135fb1c",
+    "data/generated/tokenized_pilot/biographies.tokens.bin": "e5c4059567528799de3551846879e301337311157ec43425324848de49ebd633",
+    "data/generated/tokenized_pilot/manifest.json": "d794d9c66369602234082c8dd4f4a84dc9931260f0a37ed8169d665ed5084cfa",
+    "data/generated/tokenized_pilot/qa_train.loss_start.bin": "28a4f5a887cc349b06440b3ed0d3992c86d71c2319484baa4375825db4ae4836",
+    "data/generated/tokenized_pilot/qa_train.offsets.bin": "80d40a2a2f531d16ff9a2e3297f3fa02456c625dcaf397f46a81a72fd9665aec",
+    "data/generated/tokenized_pilot/qa_train.tokens.bin": "5b023240ca1382d2fdb5f635b199554dc1f6eaf190634695efb9a659663ddcac",
+    "data/generated/tokenized_pilot/qa_validation.loss_start.bin": "a0bed278b34be58e4d0ea9def8a5be8d3771056d47c90a08a0cad8877babfba6",
+    "data/generated/tokenized_pilot/qa_validation.offsets.bin": "34f83cb5b07d1e7317fb14aa24b2c8b2d0bb91b66c9ed2f5c6687f332dca9cb6",
+    "data/generated/tokenized_pilot/qa_validation.tokens.bin": "f34d7a578bcd2e454e19b58b308bf877bafcf0470293b86c7fc96a4877a33cd1",
+    "data/generated/tokenized_pilot/report.json": "4f25d0e30afea085b754d75f6a8ad91230637a44e70c50b0a92b06d13ec4fb2f",
+    "data/generated/tokenized_pilot/tokenizer.json": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e"
+  },
+  "version": 1
+}

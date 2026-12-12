@@ -1,0 +1,15 @@
+{
+  "files": {
+    "people.jsonl": {
+      "bytes": 660420,
+      "sha256": "d4431196a9193a5f3ee85860fbfaaf0217638a6e3c46211549d7b2de6debe412"
+    }
+  },
+  "people": 128,
+  "prior_people_sha256": "15dd028b67361960b8ac16cf3f7969f401cbc981b8c5c812daa6d33884b58c4b",
+  "qa_fit": 96,
+  "qa_holdout": 32,
+  "test_evaluated": false,
+  "tokenizer_sha256": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e",
+  "variants_per_person": 5
+}

@@ -1,0 +1,36 @@
+{
+  "biography_data_used": false,
+  "config_sha256": "b658b7311887ab87d3d352d49d0b85b01b34c7659e0fe39619d3148e03782fa0",
+  "examples": 6144,
+  "lengths": [
+    2,
+    4,
+    8,
+    16,
+    24,
+    32
+  ],
+  "per_length": 1024,
+  "reserved_biography_test_evaluated": false,
+  "split": "development validation; explicitly excluded from training",
+  "task": "sum uniformly sampled zero-padded three-digit operands",
+  "validation_sha256": "756b55d8199532f89bec88a2cebcc2132e659c13aa820d59e8dce53c86a85d31",
+  "version": "addition-control-v1",
+  "vocabulary": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "+",
+    "=",
+    "<bos>",
+    "<eos>",
+    "<pad>"
+  ]
+}

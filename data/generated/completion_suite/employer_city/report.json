@@ -1,0 +1,44 @@
+{
+  "groups": {
+    "train_direct": {
+      "directional_records": 0,
+      "format": "direct",
+      "max_input_length": 40,
+      "max_target_length": 12,
+      "qa_records": 5000,
+      "records": 5000,
+      "supervised_tokens": 45284,
+      "tokens": 175865
+    },
+    "train_fact_first": {
+      "directional_records": 0,
+      "format": "fact_first",
+      "max_input_length": 74,
+      "max_target_length": 33,
+      "qa_records": 5000,
+      "records": 5000,
+      "supervised_tokens": 135568,
+      "tokens": 336149
+    },
+    "validation_direct": {
+      "directional_records": 0,
+      "format": "direct",
+      "max_input_length": 39,
+      "max_target_length": 12,
+      "qa_records": 1000,
+      "records": 1000,
+      "supervised_tokens": 9104,
+      "tokens": 35205
+    },
+    "validation_fact_first": {
+      "directional_records": 0,
+      "format": "fact_first",
+      "max_input_length": 74,
+      "max_target_length": 33,
+      "qa_records": 1000,
+      "records": 1000,
+      "supervised_tokens": 27208,
+      "tokens": 67309
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "identity": {
+    "sha256": {
+      "bios/dataset.py": "195b3ad2a489033d3e686fc1e574d15e0e9595b08757cea4e9cdf15d43f96df4",
+      "bios/loop_model.py": "b60a1cbfb8e33307368420cbb01a50bac1a90a7d5572b48d94b728920f05ed04",
+      "bios/model.py": "80e5651fac7cc9786f61b600c328bc78c45fcaebcafa69f57bc07902adc0dff7",
+      "data/generated/bios_pilot/biographies.jsonl": "d55fdea844f1224ed8d3f916b261f6c380e1d59ec82aa815930a09516c464bb3",
+      "data/generated/bios_pilot/entities.jsonl": "f259cab22c56a1020d8d2e1974586e392fbeecc0e96437572e7ed8429934f0ae",
+      "data/generated/bios_pilot/manifest.json": "318afca9bd88c0884dc68de96c5501afc24e68a21fe3cdb6177a0758b66ea148",
+      "data/generated/bios_pilot/qa_train.jsonl": "b1f7354a70b4d092282c8ce534e9f32a1d00c2d4cef446df255d0f9d7c35353b",
+      "data/generated/bios_pilot/qa_validation.jsonl": "c96d0227358c9635f46fa57071e9e1781b24e254d0f5dc0c5b837ecb5b558fd4",
+      "data/generated/bios_pilot/splits.json": "168446dd7827d3f9180439c72d8bab47af63c6636ba26c77211d6f97cb665a46"
+    }
+  },
+  "metadata": {
+    "training_contract": {
+      "architecture": "vanilla_6_w384",
+      "batch_size": 4,
+      "config_sha256": "3871ba32960f305ac748eab616e4fcefa4aaf3d433157bda9e9d96b4fc194b49",
+      "data_hashes": {
+        "biographies.offsets.bin": "3c205d99b6efa76da027d514320cb52dcdc2290a9456d57c528f01c3d135fb1c",
+        "biographies.tokens.bin": "e5c4059567528799de3551846879e301337311157ec43425324848de49ebd633",
+        "manifest.json": "d794d9c66369602234082c8dd4f4a84dc9931260f0a37ed8169d665ed5084cfa",
+        "qa_train.offsets.bin": "80d40a2a2f531d16ff9a2e3297f3fa02456c625dcaf397f46a81a72fd9665aec",
+        "qa_train.tokens.bin": "5b023240ca1382d2fdb5f635b199554dc1f6eaf190634695efb9a659663ddcac",
+        "report.json": "4f25d0e30afea085b754d75f6a8ad91230637a44e70c50b0a92b06d13ec4fb2f",
+        "tokenizer.json": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e"
+      },
+      "device_type": "cuda",
+      "groups": [
+        "biographies",
+        "qa_train"
+      ],
+      "implementation_sha256": {
+        "bios/dataset.py": "195b3ad2a489033d3e686fc1e574d15e0e9595b08757cea4e9cdf15d43f96df4",
+        "bios/loop_model.py": "b60a1cbfb8e33307368420cbb01a50bac1a90a7d5572b48d94b728920f05ed04",
+        "bios/model.py": "80e5651fac7cc9786f61b600c328bc78c45fcaebcafa69f57bc07902adc0dff7"
+      },
+      "model_config": {
+        "context_length": 512,
+        "d_model": 384,
+        "dropout": 0.0,
+        "layer_norm_eps": 1e-05,
+        "mlp_ratio": 4,
+        "n_heads": 6,
+        "n_layers": 6,
+        "repetitions": 1,
+        "rope_theta": 10000,
+        "tie_word_embeddings": true,
+        "vocab_size": 50257
+      },
+      "objective": "all_next_tokens",
+      "optimizer": {
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "clip": 1.0,
+        "eps": 1e-06,
+        "lr": 0.001,
+        "min_lr": 0.0001,
+        "warmup_updates": 1000,
+        "weight_decay": 0.1
+      },
+      "phase": "scaled_mixed",
+      "runtime": {
+        "cublas_workspace_config": ":4096:8",
+        "cudnn_benchmark": false,
+        "deterministic_algorithms": true,
+        "sdpa_backend": "math",
+        "tf32": false
+      },
+      "sampler": {
+        "continuation": "uniform_record_with_replacement",
+        "rng_seeds": {
+          "biographies": 101,
+          "qa_train": 101
+        },
+        "start": "uniform_source_token",
+        "trace_columns": [
+          "batch_row",
+          "record_index",
+          "record_offset",
+          "token_count"
+        ],
+        "version": "fresh_records_uniform_token_start_v1"
+      },
+      "seed": 101,
+      "sequence_length": 512,
+      "smoke": false,
+      "source_manifest_sha256": "318afca9bd88c0884dc68de96c5501afc24e68a21fe3cdb6177a0758b66ea148",
+      "source_order": [
+        "biographies",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "biographies",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "biographies",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "biographies",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "biographies",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "biographies",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "biographies",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "biographies",
+        "qa_train",
+        "qa_train",
+        "qa_train",
+        "qa_train"
+      ],
+      "source_text_sha256": {
+        "biographies": "d55fdea844f1224ed8d3f916b261f6c380e1d59ec82aa815930a09516c464bb3",
+        "qa_train": "b1f7354a70b4d092282c8ce534e9f32a1d00c2d4cef446df255d0f9d7c35353b"
+      },
+      "steps": 37384,
+      "torch_version": "2.5.1+cu121"
+    }
+  }
+}

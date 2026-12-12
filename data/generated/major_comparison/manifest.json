@@ -1,0 +1,82 @@
+{
+  "files": {
+    "report.json": {
+      "bytes": 3110,
+      "sha256": "862b3758ab892dee52d0cc20d40b09bfab0d77ac1d1f96c23831eb9b39cee9d7"
+    },
+    "train.jsonl": {
+      "bytes": 8959004,
+      "sha256": "7cc55221bc650e0b09a1d159db5e7aa6f3f4df1fccad62841155b3b1e0e1c600"
+    },
+    "train_direct.loss_start.bin": {
+      "bytes": 40000,
+      "sha256": "ab468e3ab2a9232c3fd05e99c31069ffe0ea874d397fdb3a6e1bc8537b7625ab"
+    },
+    "train_direct.offsets.bin": {
+      "bytes": 80008,
+      "sha256": "03588b620652ee72ae2099d0a23224281134e27e879394630b4bfb19ea659590"
+    },
+    "train_direct.tokens.bin": {
+      "bytes": 704682,
+      "sha256": "c03e31ca4787fa3b943368ace02c0fe10f3c14c2f342d562ffa66af55408f299"
+    },
+    "train_fact_first.loss_start.bin": {
+      "bytes": 40000,
+      "sha256": "0fbbfc7d5e08c000119c536c26ec24535062596786ae78ebb4f76f3eb5e62da7"
+    },
+    "train_fact_first.offsets.bin": {
+      "bytes": 80008,
+      "sha256": "371c6baadbe582b81b3ec1a17ec1ba961155e0a70d176f74983f38f7ee0be552"
+    },
+    "train_fact_first.tokens.bin": {
+      "bytes": 1633936,
+      "sha256": "be665388259924f3df03cf89a5886e4ea83331b98382b41be439282da3f76cbc"
+    },
+    "validation.jsonl": {
+      "bytes": 1791409,
+      "sha256": "726066cf36f32813ceca8b16ed1665ebcd0861495787c2e148ea7aa009309783"
+    },
+    "validation_direct.loss_start.bin": {
+      "bytes": 8000,
+      "sha256": "9fe5e4d0dc2b6833f74887eae5d8d19ee561ca2d2cf2f7f711561a06b17addf4"
+    },
+    "validation_direct.offsets.bin": {
+      "bytes": 16008,
+      "sha256": "593a5219de048be92e231a5f6d303478aba84d8ed1802caf9e7d7d3cd0b67bd8"
+    },
+    "validation_direct.tokens.bin": {
+      "bytes": 140790,
+      "sha256": "ab39fbdbb5959d4bb52d6795774f6a091686e39b7e524a7a8b2afb69e1bbbfe6"
+    },
+    "validation_fact_first.loss_start.bin": {
+      "bytes": 8000,
+      "sha256": "8d851ca882ceee5aa124317c639d1d519a9c22fb8680d6002c09d9480f86c11b"
+    },
+    "validation_fact_first.offsets.bin": {
+      "bytes": 16008,
+      "sha256": "03dd55957bb576e112b1f3bd798981096f90ea24092f077024f87edc24b534bc"
+    },
+    "validation_fact_first.tokens.bin": {
+      "bytes": 326552,
+      "sha256": "e4218f622e005065137f7efe473798f72913495624a2f273420e88089e04d727"
+    }
+  },
+  "source_sha256": {
+    "data/generated/manipulation_pilot/comparison_train.jsonl": "960297a13074331d7199cc21e1b2ecadaae43d314a431141de95f450c6261bdb",
+    "data/generated/manipulation_pilot/comparison_validation.jsonl": "2a8f06e1534656393c69e246dc4ca932ab47eae907871f4f19a537a9fadf4b81",
+    "data/generated/manipulation_pilot/rules.json": "49e431f0acf2461ecff4ca93bba7242bfef1ab1a55dbeeae5d976bb9e59ce4ae",
+    "data/generated/manipulation_pilot/source_entities.jsonl": "f259cab22c56a1020d8d2e1974586e392fbeecc0e96437572e7ed8429934f0ae",
+    "data/generated/manipulation_pilot/source_splits.json": "168446dd7827d3f9180439c72d8bab47af63c6636ba26c77211d6f97cb665a46",
+    "data/generated/tokenized_pilot/comparison_train_direct.loss_start.bin": "0331a68033786e240d51157cb5dc544c066b3c5e5f3480fc5d0d82b65a0b00e7",
+    "data/generated/tokenized_pilot/comparison_train_direct.offsets.bin": "6081efa18fdbc7109d03fe6b3909f4d382ccc78bff0c95daabe352a65e0bf3b0",
+    "data/generated/tokenized_pilot/comparison_train_direct.tokens.bin": "3c85bbb447300fd85530a5f59a1fa411a750422dfa9c73a130d4975a71ddc47d",
+    "data/generated/tokenized_pilot/comparison_validation_direct.loss_start.bin": "7099e2021bd7f91a46b8f9d76f97dc83afbda1abc43414d4d07194a8e2092e20",
+    "data/generated/tokenized_pilot/comparison_validation_direct.offsets.bin": "d9b8c5b35735f34c09554814f425427728e3813301c91e703cb9a72ed358c101",
+    "data/generated/tokenized_pilot/comparison_validation_direct.tokens.bin": "f43b937d1c28b09d2384c6eb9d3bb4e05d29f53e79e964cb151d0706da1dff86",
+    "data/generated/tokenized_pilot/report.json": "4f25d0e30afea085b754d75f6a8ad91230637a44e70c50b0a92b06d13ec4fb2f",
+    "data/generated/tokenized_pilot/tokenizer.json": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e"
+  },
+  "task": "major_score_greater",
+  "tokenizer_sha256": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e",
+  "version": 1
+}

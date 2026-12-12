@@ -1,0 +1,135 @@
+"""Locked, preflight-gated launcher for the fixed mixed-training feasibility run."""
+import argparse
+import fcntl
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import time
+
+import torch
+from bios.dataset import sha256
+from experiments.architecture_runtime import configure_runtime
+from experiments.architecture_study import atomic_json, ensure_identity, reconcile_metrics
+from experiments.diagnose_storage import select_people
+from experiments.evaluate import verify_file
+from experiments.mixed_train import (TOKENS, CONFIG, SOURCES, STEPS, MILESTONES,
+    read_config, make_contract, ORDER_SEEDS, SOURCE_ORDER)
+from experiments.mixed_evaluate import EVAL_SOURCES
+from experiments.run_state import prepare_training, evaluation_complete
+
+SOURCE = Path('data/generated/bios_pilot')
+ROOT = Path('runs/mixed_bio_qa_vanilla_4_seed101')
+STUDY_SOURCES = tuple(dict.fromkeys(SOURCES + EVAL_SOURCES + (
+    'experiments/mixed_study.py', 'experiments/mixed_preflight.py', 'tests/test_mixed_training.py',
+    'scripts/preflight_bouchet_mixed.sbatch', 'scripts/submit_bouchet_mixed.sbatch')))
+
+
+def identity():
+    runtime = configure_runtime()
+    if not os.environ.get('SLURM_JOB_ID') or not torch.cuda.is_available():
+        raise ValueError('Requires Slurm GPU allocation')
+    from types import SimpleNamespace
+    args = SimpleNamespace(tokens=TOKENS, config=CONFIG, steps=STEPS,
+        batch_size=4, sequence_length=512, smoke=False, device='cuda')
+    contract = make_contract(args, read_config(CONFIG), runtime)
+    manifest = json.loads((SOURCE/'manifest.json').read_text())
+    source_files = ('splits.json', 'entities.jsonl', 'biographies.jsonl', 'qa_train.jsonl', 'qa_validation.jsonl')
+    for name in source_files:
+        verify_file(SOURCE, manifest, name)
+    if sha256(SOURCE/'manifest.json') != contract['source_manifest_sha256']:
+        raise ValueError('Wrong source lineage')
+    files = list(STUDY_SOURCES) + [str(SOURCE/n) for n in (*source_files, 'manifest.json')]
+    return dict(training_contract=contract, gpu=torch.cuda.get_device_name(),
+                sha256={p: sha256(Path(p)) for p in files})
+
+
+def command(root, label, argv):
+    start = time.monotonic()
+    result = subprocess.run([sys.executable, '-m', *map(str, argv)])
+    with (root/'commands.jsonl').open('a') as f:
+        f.write(json.dumps(dict(label=label, argv=list(map(str, argv)), returncode=result.returncode,
+                               seconds=time.monotonic()-start))+'\n')
+    result.check_returncode()
+
+
+def validate_checkpoint(path, contract, step=None):
+    state = torch.load(path, map_location='cpu', weights_only=False)
+    if (state['training_contract'] != contract or state['phase'] != 'mixed'
+            or state['model_config'] != contract['model_config']):
+        raise ValueError('Checkpoint identity differs')
+    if step is not None and state['step'] != step:
+        raise ValueError('Wrong milestone')
+    if state['tokens_seen'] != {g: state['step'] * SOURCE_ORDER.count(g) *
+            contract['batch_size'] * contract['sequence_length'] for g in ORDER_SEEDS}:
+        raise ValueError('Checkpoint token counters differ')
+    return state['step']
+
+
+def checked_evaluation(out, checkpoint, mode, no_eos, selected):
+    if not evaluation_complete(out):
+        return False
+    s = json.loads((out/'summary.json').read_text())
+    expected = dict(checkpoint_sha256=sha256(checkpoint), mode=mode,
+        initial_eos=not no_eos, context_supplied=False, checkpoint_phase='mixed',
+        full_validation=mode == 'qa', batch_size=16, selected_people=selected,
+        test_evaluated=False, checkpoint_smoke=False, training_regime='mixed_packed_bio_qa',
+        primary_qa_prompt=mode == 'qa' and not no_eos, generation_precision='float32')
+    if any(s.get(k) != v for k, v in expected.items()):
+        raise ValueError('Evaluation identity differs')
+    if s['implementation_sha256'] != {p: sha256(Path(p)) for p in EVAL_SOURCES}:
+        raise ValueError('Evaluation sources changed')
+    return True
+
+
+def ensure_milestone(root, contract, stop):
+    trainroot = root/'training'
+    current, history = trainroot/'checkpoint.pt', trainroot/f'checkpoint_step{stop}.pt'
+    if history.exists():
+        validate_checkpoint(history, contract, stop)
+        return history
+    prepare_training(trainroot)
+    step = validate_checkpoint(current, contract) if current.exists() else None
+    if step is not None and step > stop:
+        raise ValueError('Cannot substitute a later checkpoint for a missing milestone')
+    if step is None or step < stop:
+        if step is not None:
+            reconcile_metrics(trainroot, step)
+        command(root, f'train_{stop}', ['experiments.mixed_train', '--output', trainroot,
+            '--stop-at', stop] + (['--resume'] if step is not None else []))
+    validate_checkpoint(current, contract, stop)
+    os.link(current, history)  # Trainer always atomically replaces current.
+    return history
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--preflight', type=Path, required=True)
+    args = p.parse_args()
+    current_identity = identity()
+    verified = json.loads(args.preflight.read_text())
+    if verified.get('status') != 'passed' or verified.get('identity') != current_identity:
+        raise ValueError('Missing or stale GPU preflight')
+    Path('runs').mkdir(exist_ok=True)
+    with Path(str(ROOT)+'.lock').open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        ensure_identity(ROOT, dict(**current_identity, preflight_sha256=sha256(args.preflight)))
+        with (ROOT/'allocations.jsonl').open('a') as f:
+            f.write(json.dumps(dict(job_id=os.environ['SLURM_JOB_ID'], gpu=current_identity['gpu']))+'\n')
+        splits = json.loads((SOURCE/'splits.json').read_text())
+        selected = select_people(splits, 256, 4915)
+        for stop in MILESTONES:
+            checkpoint = ensure_milestone(ROOT, current_identity['training_contract'], stop)
+            for label, mode, no_eos in (('qa', 'qa', False), ('qa_no_eos', 'qa', True), ('bio', 'bio', False)):
+                out = ROOT/f'{label}_step{stop}'
+                if not checked_evaluation(out, checkpoint, mode, no_eos, selected):
+                    command(ROOT, f'{label}_{stop}', ['experiments.mixed_evaluate', '--checkpoint', checkpoint,
+                        '--output', out, '--mode', mode, '--batch-size', 16] + (['--qa-no-initial-eos'] if no_eos else []))
+        # Gate interpretation and result audit occur after completion, not by launching more jobs.
+        atomic_json(ROOT/'complete.json', dict(steps=STEPS, test_evaluated=False,
+            checkpoint_sha256={str(p): sha256(p) for p in sorted((ROOT/'training').glob('*.pt'))}))
+
+
+if __name__ == '__main__':
+    main()

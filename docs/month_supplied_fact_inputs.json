@@ -1,0 +1,37 @@
+{
+  "architectures": {
+    "vanilla_6_w384": {
+      "root": "runs/month_retention_vanilla6_direct_rehearsal_seed101",
+      "checkpoint": "runs/month_retention_vanilla6_direct_rehearsal_seed101/eval_step5000.pt",
+      "checkpoint_sha256": "b64c6b8c162029e80634954d7dc2a4e799d4cb6a22e8898ff0b998fc4e3a70ad",
+      "prior_predictions": "runs/month_retention_vanilla6_direct_rehearsal_seed101/manipulation_step5000/predictions.jsonl",
+      "prior_predictions_sha256": "b29b478399d06553fd212a9136ee128639e67ba2f6c9b797f4f922ecdd4ea213",
+      "archive": "artifacts/month_retention_research_archive11.tar.gz",
+      "archive_sha256": "0a0d399621429e832b4752d6727c4d756c8b5741bcda2fd22243ef39281a9dab",
+      "audit": "docs/month_retention_research_audit.json",
+      "audit_sha256": "d35f0c4957a71663058a0901c254b2e8a36b418b67f35cad2ed12403bb91c173"
+    },
+    "loop_6x2_w384": {
+      "root": "runs/month_architecture_loop_6x2_w384_seed101",
+      "checkpoint": "runs/month_architecture_loop_6x2_w384_seed101/eval_step5000.pt",
+      "checkpoint_sha256": "ab19060f12610cea1d68b9b74b7620800a249c90c817d685968891d772b0f406",
+      "prior_predictions": "runs/month_architecture_loop_6x2_w384_seed101/manipulation_step5000/predictions.jsonl",
+      "prior_predictions_sha256": "47e5a4c418b96614a67d6baf65bfb15b20dbfc0ed273c6beb2f03e75bac36113",
+      "archive": "artifacts/month_architecture_research_archive12.tar.gz",
+      "archive_sha256": "f1a071019172bd30d27733fddb5ebff997fb393e4e0b23d3183229f3c6b4a002",
+      "audit": "docs/month_architecture_research_audit.json",
+      "audit_sha256": "646207346f0b96dbfe9ecc3ab539a53549618216d8eba643cd6ec1851659dc2c"
+    },
+    "vanilla_12_w384": {
+      "root": "runs/month_architecture_vanilla_12_w384_seed101",
+      "checkpoint": "runs/month_architecture_vanilla_12_w384_seed101/eval_step5000.pt",
+      "checkpoint_sha256": "4b06c70247437f231e8d2d7ccc33729ce41ac194ac0383690bb681e00ad48f01",
+      "prior_predictions": "runs/month_architecture_vanilla_12_w384_seed101/manipulation_step5000/predictions.jsonl",
+      "prior_predictions_sha256": "40207336cb7df3a2d3fb9eafc4a1881745e3e70632978515c729802e390b266d",
+      "archive": "artifacts/month_architecture_research_archive12.tar.gz",
+      "archive_sha256": "f1a071019172bd30d27733fddb5ebff997fb393e4e0b23d3183229f3c6b4a002",
+      "audit": "docs/month_architecture_research_audit.json",
+      "audit_sha256": "646207346f0b96dbfe9ecc3ab539a53549618216d8eba643cd6ec1851659dc2c"
+    }
+  }
+}

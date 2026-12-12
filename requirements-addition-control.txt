@@ -1,0 +1,3 @@
+# Isolated cluster venv inherits the already installed torch 2.5.1+cu121 / numpy.
+# Explicit-LR Adafactor; do not substitute torch.optim.Adafactor's relative LR.
+transformers==4.46.3

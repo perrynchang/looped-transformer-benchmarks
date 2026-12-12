@@ -1,0 +1,4 @@
+# Generation manifests hash the original bytes of data and configuration files.
+/data/generated/** -text
+/configs/*.json -text
+*.bin binary

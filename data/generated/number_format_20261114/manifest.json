@@ -1,0 +1,17 @@
+{
+  "files": {
+    "development.jsonl": {
+      "bytes": 1126284,
+      "sha256": "d52b015644efc8740304806fab1117c8b25e03ab36efed488ab9384f67f80490"
+    },
+    "fit.jsonl": {
+      "bytes": 58224,
+      "sha256": "0503c96006d53eb6f4093e0ec0cdf111e27d35a7dcd33c879fc8d4bd0e6abf1d"
+    },
+    "report.json": {
+      "bytes": 3174,
+      "sha256": "4ce0725caf757cd1ac5c7d6940f805bf059632c6306989cc172fc025496f8286"
+    }
+  },
+  "tokenizer_sha256": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e"
+}

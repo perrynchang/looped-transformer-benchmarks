@@ -1,0 +1,12 @@
+{
+  "bytes": 30012589,
+  "canonical_plus_natural_formats": 6,
+  "people": 6000,
+  "people_sha256": "95cca9bfc09c6ff5a59202b3c150fd1aa47c3d12a2d30394876326dc46cb3283",
+  "qa_train_people": 5000,
+  "qa_validation_people": 1000,
+  "record_train_people": 6000,
+  "reserved_test_people_used": false,
+  "tokenizer_sha256": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e",
+  "training_probe_people": 256
+}

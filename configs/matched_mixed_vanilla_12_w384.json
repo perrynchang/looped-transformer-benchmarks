@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model": {
+    "architecture": "gpt2_style_rope",
+    "vocab_size": 50257,
+    "d_model": 384,
+    "n_heads": 6,
+    "head_dim": 64,
+    "mlp_ratio": 4,
+    "activation": "gelu_new",
+    "normalization": "pre_layer_norm",
+    "layer_norm_eps": 1e-05,
+    "linear_bias": true,
+    "layer_norm_bias": true,
+    "tie_word_embeddings": true,
+    "output_bias": false,
+    "rope_theta": 10000,
+    "context_length": 512,
+    "dropout": 0.0,
+    "n_layers": 12,
+    "repetitions": 1
+  }
+}

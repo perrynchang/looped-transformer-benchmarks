@@ -1,0 +1,24 @@
+{
+  "groups": {
+    "train_direct": {
+      "directional_records": 6000,
+      "format": "direct",
+      "max_input_length": 58,
+      "max_target_length": 47,
+      "qa_records": 5000,
+      "records": 11000,
+      "supervised_tokens": 269115,
+      "tokens": 513480
+    },
+    "validation_direct": {
+      "directional_records": 0,
+      "format": "direct",
+      "max_input_length": 56,
+      "max_target_length": 7,
+      "qa_records": 1000,
+      "records": 1000,
+      "supervised_tokens": 5101,
+      "tokens": 51588
+    }
+  }
+}

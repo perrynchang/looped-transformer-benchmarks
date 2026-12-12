@@ -1,0 +1,145 @@
+{
+  "cases_by_split_and_task": {
+    "test": {
+      "birth_month_difference": 8000,
+      "birth_month_even": 4000,
+      "birth_month_later": 8000,
+      "birth_month_mod6": 4000,
+      "birth_month_number": 4000,
+      "major_score": 4000,
+      "major_score_difference": 8000,
+      "major_score_greater": 8000,
+      "major_score_mod20": 4000,
+      "major_score_mod5": 4000
+    },
+    "train": {
+      "birth_month_difference": 10000,
+      "birth_month_even": 5000,
+      "birth_month_later": 10000,
+      "birth_month_mod6": 5000,
+      "birth_month_number": 5000,
+      "major_score": 5000,
+      "major_score_difference": 10000,
+      "major_score_greater": 10000,
+      "major_score_mod20": 5000,
+      "major_score_mod5": 5000
+    },
+    "validation": {
+      "birth_month_difference": 2000,
+      "birth_month_even": 1000,
+      "birth_month_later": 2000,
+      "birth_month_mod6": 1000,
+      "birth_month_number": 1000,
+      "major_score": 1000,
+      "major_score_difference": 2000,
+      "major_score_greater": 2000,
+      "major_score_mod20": 1000,
+      "major_score_mod5": 1000
+    }
+  },
+  "config": {
+    "comparison_partners_per_person": 2,
+    "seed": 4911
+  },
+  "dataset_kind": "bioS_style_classification_and_comparison",
+  "files": {
+    "classification_test.jsonl": {
+      "bytes": 19983682,
+      "sha256": "9c79fea64efd2ee0fd75835b59eb8c40c65d9e7f006735b357e296bf46c8570f"
+    },
+    "classification_train.jsonl": {
+      "bytes": 24987410,
+      "sha256": "16695f68651fb83ec8a9df995289cd2ddec27e2d5d9ba347e806171103e3223c"
+    },
+    "classification_validation.jsonl": {
+      "bytes": 4994285,
+      "sha256": "46f3b48fefacde6d51f8196fa021bca3c4bc02a296c3889878e673f5b23a1651"
+    },
+    "comparison_test.jsonl": {
+      "bytes": 36329669,
+      "sha256": "7f88bb8b9c81649f68e7dd638d51dfc438784896daed3ac401201546a98dfe73"
+    },
+    "comparison_train.jsonl": {
+      "bytes": 45417513,
+      "sha256": "960297a13074331d7199cc21e1b2ecadaae43d314a431141de95f450c6261bdb"
+    },
+    "comparison_validation.jsonl": {
+      "bytes": 9078448,
+      "sha256": "2a8f06e1534656393c69e246dc4ca932ab47eae907871f4f19a537a9fadf4b81"
+    },
+    "config.json": {
+      "bytes": 58,
+      "sha256": "be3a43222023743219a9f5b543a127f31dea14c8a2c466999fda0ff65a3720ed"
+    },
+    "rules.json": {
+      "bytes": 3215,
+      "sha256": "49e431f0acf2461ecff4ca93bba7242bfef1ab1a55dbeeae5d976bb9e59ce4ae"
+    },
+    "samples.md": {
+      "bytes": 2788,
+      "sha256": "b9ea061fecf7780452953dd7986768b5807156493afdaf06a1868c4c3ecf7ec4"
+    },
+    "source_entities.jsonl": {
+      "bytes": 3685677,
+      "sha256": "f259cab22c56a1020d8d2e1974586e392fbeecc0e96437572e7ed8429934f0ae"
+    },
+    "source_manifest.json": {
+      "bytes": 4245,
+      "sha256": "318afca9bd88c0884dc68de96c5501afc24e68a21fe3cdb6177a0758b66ea148"
+    },
+    "source_splits.json": {
+      "bytes": 160058,
+      "sha256": "168446dd7827d3f9180439c72d8bab47af63c6636ba26c77211d6f97cb665a46"
+    },
+    "source_vocabulary.json": {
+      "bytes": 13827,
+      "sha256": "4d39f437ed56cfe8a188d648c4acdcebf16ccb85c5404db4ae8d4501966b986e"
+    },
+    "statistics.json": {
+      "bytes": 24355,
+      "sha256": "1516e89b2f8e76d05315bd3e5dc26946c11b716049cf0404e7b3305435406b0a"
+    },
+    "tasks.json": {
+      "bytes": 7827,
+      "sha256": "c9230656b313ee4e15ec514623fc5fe7dc2412710b06e94eb401ad529ed97400"
+    }
+  },
+  "people_by_split": {
+    "test": 4000,
+    "train": 5000,
+    "validation": 1000
+  },
+  "protocol": {
+    "cot": "explicit relevant facts and operation in the generated completion; no oracle facts in the prompt",
+    "formats": "paired alternatives; selecting direct or cot does not change questions, people, or final answers",
+    "label_balance": "natural distribution; no answer-dependent resampling; see majority baselines",
+    "metadata": "source snapshots, IDs, operands, required_facts, answer, reasoning and rule tables are audit data, not prompt inputs",
+    "model_input_fields": "row[format]['prompt'] and row[format]['completion'] for training; prompt only for evaluation",
+    "pair_sampling": "k distinct uniform right partners per left person, k=min(configured partners,n-1); no self pairs; reverse pairs allowed",
+    "pair_sharing": "same ordered pairs for all four comparison tasks and both answer formats",
+    "pending": "tokenization, model training, partial/dual retrieval and inverse search",
+    "rule_learning": "month convention is specified; arbitrary major scores must be learned during task adaptation",
+    "split_unit": "person; copied from source BIO dataset"
+  },
+  "python_version": "3.14.7",
+  "reference": "https://arxiv.org/html/2309.14402v2#S4",
+  "schema_version": 1,
+  "source_files": {
+    "source_entities.jsonl": "entities.jsonl",
+    "source_splits.json": "splits.json",
+    "source_vocabulary.json": "vocabulary.json"
+  },
+  "source_manifest_sha256": "318afca9bd88c0884dc68de96c5501afc24e68a21fe3cdb6177a0758b66ea148",
+  "source_sha256": {
+    "__init__.py": "b48b83d2bc08c91de0b58b38a13d0be4a02ae5f2b845c1c6795913f15ca6d8be",
+    "__main__.py": "8fbce84d5af948e9cbdb61e203965d28dfb6bd9c4dc8c23f262696e4d8933ce1",
+    "dataset.py": "195b3ad2a489033d3e686fc1e574d15e0e9595b08757cea4e9cdf15d43f96df4",
+    "manipulation.py": "9129d507aac15f17c349c5177b8e7483622a1ee87fda8cb66d2281a3de075005",
+    "manipulation_validate.py": "177dbe7814f8f452d93284f974ff52d873cc6de2e9b78f2477a3c1910809adcf",
+    "resources.py": "736db559db7db7c32e78667a1158bcf20fbf9d6904a7d9ef87699440ca06894e",
+    "task_rules.py": "dc2960eb5e80673d8c35a9d659dfb2ce2f24951c8bc2f9ff8864b298372cdc73",
+    "validate.py": "6576eb8ecffb8c12fe12fcebbc39c0ab51dcc220ed9411401b5eaa9e66c34638"
+  },
+  "target_formats_per_case": 2,
+  "unique_cases": 140000
+}

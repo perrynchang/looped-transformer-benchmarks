@@ -1,0 +1,74 @@
+{
+  "eos_id": 50256,
+  "groups": {
+    "train_direct": {
+      "format": "direct",
+      "labels": {
+        "No": 4974,
+        "Yes": 5026
+      },
+      "max_input_length": 39,
+      "max_target_length": 3,
+      "records": 10000,
+      "supervised_tokens": 30000,
+      "tokens": 352341
+    },
+    "train_fact_first": {
+      "format": "fact_first",
+      "labels": {
+        "No": 4974,
+        "Yes": 5026
+      },
+      "max_input_length": 87,
+      "max_target_length": 39,
+      "records": 10000,
+      "supervised_tokens": 344627,
+      "tokens": 816968
+    },
+    "validation_direct": {
+      "format": "direct",
+      "labels": {
+        "No": 1013,
+        "Yes": 987
+      },
+      "max_input_length": 38,
+      "max_target_length": 3,
+      "records": 2000,
+      "supervised_tokens": 6000,
+      "tokens": 70395
+    },
+    "validation_fact_first": {
+      "format": "fact_first",
+      "labels": {
+        "No": 1013,
+        "Yes": 987
+      },
+      "max_input_length": 85,
+      "max_target_length": 38,
+      "records": 2000,
+      "supervised_tokens": 68881,
+      "tokens": 163276
+    }
+  },
+  "source_sha256": {
+    "data/generated/manipulation_pilot/comparison_train.jsonl": "960297a13074331d7199cc21e1b2ecadaae43d314a431141de95f450c6261bdb",
+    "data/generated/manipulation_pilot/comparison_validation.jsonl": "2a8f06e1534656393c69e246dc4ca932ab47eae907871f4f19a537a9fadf4b81",
+    "data/generated/manipulation_pilot/rules.json": "49e431f0acf2461ecff4ca93bba7242bfef1ab1a55dbeeae5d976bb9e59ce4ae",
+    "data/generated/manipulation_pilot/source_entities.jsonl": "f259cab22c56a1020d8d2e1974586e392fbeecc0e96437572e7ed8429934f0ae",
+    "data/generated/manipulation_pilot/source_splits.json": "168446dd7827d3f9180439c72d8bab47af63c6636ba26c77211d6f97cb665a46",
+    "data/generated/tokenized_pilot/comparison_train_direct.loss_start.bin": "0331a68033786e240d51157cb5dc544c066b3c5e5f3480fc5d0d82b65a0b00e7",
+    "data/generated/tokenized_pilot/comparison_train_direct.offsets.bin": "6081efa18fdbc7109d03fe6b3909f4d382ccc78bff0c95daabe352a65e0bf3b0",
+    "data/generated/tokenized_pilot/comparison_train_direct.tokens.bin": "3c85bbb447300fd85530a5f59a1fa411a750422dfa9c73a130d4975a71ddc47d",
+    "data/generated/tokenized_pilot/comparison_validation_direct.loss_start.bin": "7099e2021bd7f91a46b8f9d76f97dc83afbda1abc43414d4d07194a8e2092e20",
+    "data/generated/tokenized_pilot/comparison_validation_direct.offsets.bin": "d9b8c5b35735f34c09554814f425427728e3813301c91e703cb9a72ed358c101",
+    "data/generated/tokenized_pilot/comparison_validation_direct.tokens.bin": "f43b937d1c28b09d2384c6eb9d3bb4e05d29f53e79e964cb151d0706da1dff86",
+    "data/generated/tokenized_pilot/report.json": "4f25d0e30afea085b754d75f6a8ad91230637a44e70c50b0a92b06d13ec4fb2f",
+    "data/generated/tokenized_pilot/tokenizer.json": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e"
+  },
+  "task": "major_score_greater",
+  "test_evaluated": false,
+  "tokenizer_sha256": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e",
+  "truncation": false,
+  "version": 1,
+  "vocab_size": 50257
+}

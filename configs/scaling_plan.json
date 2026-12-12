@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "model": {
+    "architecture": "gpt2_style_rope",
+    "vocab_size": 50257,
+    "d_model": 128,
+    "n_heads": 2,
+    "head_dim": 64,
+    "mlp_ratio": 4,
+    "activation": "gelu_new",
+    "normalization": "pre_layer_norm",
+    "layer_norm_eps": 1e-05,
+    "linear_bias": true,
+    "layer_norm_bias": true,
+    "tie_word_embeddings": true,
+    "output_bias": false,
+    "rope_theta": 10000,
+    "context_length": 512,
+    "dropout": 0.0
+  },
+  "first_baseline": "vanilla_4",
+  "architectures": [
+    {
+      "name": "vanilla_2",
+      "unique_layers": 2,
+      "repetitions": 1,
+      "role": "optional smaller capacity control"
+    },
+    {
+      "name": "vanilla_4",
+      "unique_layers": 4,
+      "repetitions": 1,
+      "role": "first baseline and parameter matched control"
+    },
+    {
+      "name": "loop_4x2",
+      "unique_layers": 4,
+      "repetitions": 2,
+      "role": "primary loop comparison"
+    },
+    {
+      "name": "vanilla_8",
+      "unique_layers": 8,
+      "repetitions": 1,
+      "role": "depth matched control for loop_4x2"
+    },
+    {
+      "name": "loop_4x4",
+      "unique_layers": 4,
+      "repetitions": 4,
+      "role": "later loop extension"
+    },
+    {
+      "name": "vanilla_16",
+      "unique_layers": 16,
+      "repetitions": 1,
+      "role": "depth matched control for loop_4x4"
+    }
+  ],
+  "population_sizes": [
+    10000,
+    25000,
+    50000,
+    100000,
+    200000
+  ],
+  "first_scaled_population": 50000,
+  "master_population": 200000,
+  "variants_per_person": 5,
+  "exposure_checkpoints": [
+    10,
+    100,
+    300,
+    1000
+  ],
+  "training": {
+    "optimizer": "adamw",
+    "learning_rate_candidates": [
+      0.0003,
+      0.001
+    ],
+    "weight_decay": 0.02,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "gradient_clip_norm": 1.0,
+    "global_batch_tokens": 16384,
+    "scheduler": "cosine",
+    "warmup_fraction": 0.05,
+    "minimum_lr_fraction": 0.1,
+    "precision": "bfloat16_if_supported_else_float32",
+    "device_target": "one_gpu",
+    "pilot_exposure_target": 100,
+    "main_exposure_target": 1000
+  },
+  "data_seed": 4910,
+  "training_seeds": [
+    101,
+    102,
+    103
+  ]
+}

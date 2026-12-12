@@ -1,0 +1,86 @@
+{
+  "eos_id": 50256,
+  "groups": {
+    "train_direct": {
+      "format": "direct",
+      "labels": {
+        "0": 1007,
+        "1": 996,
+        "2": 1010,
+        "3": 992,
+        "4": 995
+      },
+      "max_input_length": 33,
+      "max_target_length": 3,
+      "records": 5000,
+      "supervised_tokens": 15000,
+      "tokens": 145581
+    },
+    "train_fact_first": {
+      "format": "fact_first",
+      "labels": {
+        "0": 1007,
+        "1": 996,
+        "2": 1010,
+        "3": 992,
+        "4": 995
+      },
+      "max_input_length": 57,
+      "max_target_length": 18,
+      "records": 5000,
+      "supervised_tokens": 78659,
+      "tokens": 264240
+    },
+    "validation_direct": {
+      "format": "direct",
+      "labels": {
+        "0": 186,
+        "1": 195,
+        "2": 210,
+        "3": 204,
+        "4": 205
+      },
+      "max_input_length": 31,
+      "max_target_length": 3,
+      "records": 1000,
+      "supervised_tokens": 3000,
+      "tokens": 29101
+    },
+    "validation_fact_first": {
+      "format": "fact_first",
+      "labels": {
+        "0": 186,
+        "1": 195,
+        "2": 210,
+        "3": 204,
+        "4": 205
+      },
+      "max_input_length": 56,
+      "max_target_length": 18,
+      "records": 1000,
+      "supervised_tokens": 15727,
+      "tokens": 52828
+    }
+  },
+  "source_sha256": {
+    "data/generated/manipulation_pilot/classification_train.jsonl": "16695f68651fb83ec8a9df995289cd2ddec27e2d5d9ba347e806171103e3223c",
+    "data/generated/manipulation_pilot/classification_validation.jsonl": "46f3b48fefacde6d51f8196fa021bca3c4bc02a296c3889878e673f5b23a1651",
+    "data/generated/manipulation_pilot/rules.json": "49e431f0acf2461ecff4ca93bba7242bfef1ab1a55dbeeae5d976bb9e59ce4ae",
+    "data/generated/manipulation_pilot/source_entities.jsonl": "f259cab22c56a1020d8d2e1974586e392fbeecc0e96437572e7ed8429934f0ae",
+    "data/generated/manipulation_pilot/source_splits.json": "168446dd7827d3f9180439c72d8bab47af63c6636ba26c77211d6f97cb665a46",
+    "data/generated/tokenized_pilot/classification_train_direct.loss_start.bin": "f5f2539a9774f552989b9f7e6fb5ae75e1bc55c392d1abdd59abb5afc9d64530",
+    "data/generated/tokenized_pilot/classification_train_direct.offsets.bin": "3e7a04a2261aef977ed881d04a3eb98e53d9e12a81b3b6f121655f2bc000777d",
+    "data/generated/tokenized_pilot/classification_train_direct.tokens.bin": "f87d768996aad7c48e8e25c7d570342481c3051b5902857f40a7371de2bea05d",
+    "data/generated/tokenized_pilot/classification_validation_direct.loss_start.bin": "5f93fcce5b8ca97629a0d273f5f5d69cc049d857f9aed560e5f85beb582e1e88",
+    "data/generated/tokenized_pilot/classification_validation_direct.offsets.bin": "1cb69683de6a01bd7f10bc0edf685e72ffaaf134f2d25af42b1886083d418bff",
+    "data/generated/tokenized_pilot/classification_validation_direct.tokens.bin": "8a9db793ace3099b15a5fe6d056460dbf386eee0e3367bf754a25b0deef8a657",
+    "data/generated/tokenized_pilot/report.json": "4f25d0e30afea085b754d75f6a8ad91230637a44e70c50b0a92b06d13ec4fb2f",
+    "data/generated/tokenized_pilot/tokenizer.json": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e"
+  },
+  "task": "major_score_mod5",
+  "test_evaluated": false,
+  "tokenizer_sha256": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e",
+  "truncation": false,
+  "version": 1,
+  "vocab_size": 50257
+}

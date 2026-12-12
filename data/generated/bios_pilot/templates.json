@@ -1,0 +1,108 @@
+{
+  "biography": {
+    "birth_city": [
+      "{subject} {was_were} born in {value}.",
+      "{subject} names {value} as the city of birth.",
+      "{subject} lists {value} as a birthplace.",
+      "{subject} gives {value} as the birth city.",
+      "{subject} reports being born in {value}.",
+      "{subject} has a recorded birthplace of {value}.",
+      "{subject} identifies {value} as the birthplace.",
+      "{subject} first entered the world in {value}.",
+      "{subject} records {value} as the city of birth.",
+      "{subject} states that the birthplace is {value}.",
+      "{subject} notes a birth city of {value}.",
+      "{subject} cites {value} as the place of birth."
+    ],
+    "birth_date": [
+      "{subject} {was_were} born on {value}.",
+      "{subject} came into the world on {value}.",
+      "{subject} has a recorded birth date of {value}.",
+      "{subject} lists a date of birth of {value}.",
+      "{subject} entered the world on {value}.",
+      "{subject} gives {value} as a birth date.",
+      "{subject} records {value} as a date of birth.",
+      "{subject} identifies {value} as the date of birth.",
+      "{subject} reports being born on {value}.",
+      "{subject} states a birth date of {value}.",
+      "{subject} notes {value} as the date of birth.",
+      "{subject} arrived in the world on {value}."
+    ],
+    "company_city": [
+      "{subject} worked in {value}.",
+      "{subject} had a workplace in {value}.",
+      "{subject} {was_were} employed in {value}.",
+      "{subject} performed professional duties in {value}.",
+      "{subject} pursued a career in the city of {value}.",
+      "{subject} held a job based in {value}.",
+      "{subject} lists {value} as the work city.",
+      "{subject} names {value} as the city of employment.",
+      "{subject} reports working in {value}.",
+      "{subject} carried out work in {value}.",
+      "{subject} had employment located in {value}.",
+      "{subject} identifies {value} as the location of work."
+    ],
+    "employer": [
+      "{subject} worked for {value}.",
+      "{subject} held a job at {value}.",
+      "{subject} {was_were} employed by {value}.",
+      "{subject} joined the staff of {value}.",
+      "{subject} worked as an employee of {value}.",
+      "{subject} held a position with {value}.",
+      "{subject} pursued a career at {value}.",
+      "{subject} lists {value} as the employer.",
+      "{subject} names {value} as the employing company.",
+      "{subject} served on the staff at {value}.",
+      "{subject} took employment with {value}.",
+      "{subject} became an employee at {value}."
+    ],
+    "major": [
+      "{subject} majored in {value}.",
+      "{subject} studied {value} as a major.",
+      "{subject} chose {value} as a field of study.",
+      "{subject} pursued a major in {value}.",
+      "{subject} specialized in {value} during university studies.",
+      "{subject} completed a course of study in {value}.",
+      "{subject} selected {value} as a university major.",
+      "{subject} focused university studies on {value}.",
+      "{subject} lists a major of {value}.",
+      "{subject} received an education with a major in {value}.",
+      "{subject} undertook a degree program in {value}.",
+      "{subject} names {value} as the field of study."
+    ],
+    "university": [
+      "{subject} attended {value}.",
+      "{subject} studied at {value}.",
+      "{subject} received a university education at {value}.",
+      "{subject} pursued university studies at {value}.",
+      "{subject} enrolled at {value}.",
+      "{subject} took university courses at {value}.",
+      "{subject} completed university studies at {value}.",
+      "{subject} {was_were} a student at {value}.",
+      "{subject} went to {value} for university studies.",
+      "{subject} received academic instruction at {value}.",
+      "{subject} undertook university coursework at {value}.",
+      "{subject} lists {value} as the institution attended."
+    ]
+  },
+  "questions": {
+    "birth_city": "In which city was {name} born?",
+    "birth_date": "On what date was {name} born?",
+    "company_city": "In which city did {name} work?",
+    "employer": "Which company employed {name}?",
+    "major": "What was {name}'s university major?",
+    "university": "Which university did {name} attend?"
+  },
+  "they_verbs": {
+    "cites": "cite",
+    "gives": "give",
+    "has": "have",
+    "identifies": "identify",
+    "lists": "list",
+    "names": "name",
+    "notes": "note",
+    "records": "record",
+    "reports": "report",
+    "states": "state"
+  }
+}

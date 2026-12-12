@@ -1,0 +1,11 @@
+{
+  "bytes": 21547909,
+  "data_sha256": "0d0b99f11ece2f5b4058992b1536711db76fee10a1b2e26cb4ecbe658341250c",
+  "people": 6000,
+  "records": 30000,
+  "reserved_test_people_used": false,
+  "source_sha256": "d55fdea844f1224ed8d3f916b261f6c380e1d59ec82aa815930a09516c464bb3",
+  "tokenizer_sha256": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e",
+  "validation_questions_included": false,
+  "variants_per_person": 5
+}

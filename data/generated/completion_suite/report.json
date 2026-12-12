@@ -1,0 +1,219 @@
+{
+  "groups": {
+    "birth_day/train_direct": {
+      "directional_records": 0,
+      "format": "direct",
+      "max_input_length": 29,
+      "max_target_length": 3,
+      "qa_records": 5000,
+      "records": 5000,
+      "supervised_tokens": 15000,
+      "tokens": 125581
+    },
+    "birth_day/train_fact_first": {
+      "directional_records": 0,
+      "format": "fact_first",
+      "max_input_length": 47,
+      "max_target_length": 15,
+      "qa_records": 5000,
+      "records": 5000,
+      "supervised_tokens": 71794,
+      "tokens": 217375
+    },
+    "birth_day/validation_direct": {
+      "directional_records": 0,
+      "format": "direct",
+      "max_input_length": 27,
+      "max_target_length": 3,
+      "qa_records": 1000,
+      "records": 1000,
+      "supervised_tokens": 3000,
+      "tokens": 25101
+    },
+    "birth_day/validation_fact_first": {
+      "directional_records": 0,
+      "format": "fact_first",
+      "max_input_length": 46,
+      "max_target_length": 15,
+      "qa_records": 1000,
+      "records": 1000,
+      "supervised_tokens": 14350,
+      "tokens": 43451
+    },
+    "birth_year/train_direct": {
+      "directional_records": 0,
+      "format": "direct",
+      "max_input_length": 29,
+      "max_target_length": 4,
+      "qa_records": 5000,
+      "records": 5000,
+      "supervised_tokens": 16794,
+      "tokens": 127375
+    },
+    "birth_year/train_fact_first": {
+      "directional_records": 0,
+      "format": "fact_first",
+      "max_input_length": 48,
+      "max_target_length": 16,
+      "qa_records": 5000,
+      "records": 5000,
+      "supervised_tokens": 73588,
+      "tokens": 219169
+    },
+    "birth_year/validation_direct": {
+      "directional_records": 0,
+      "format": "direct",
+      "max_input_length": 28,
+      "max_target_length": 4,
+      "qa_records": 1000,
+      "records": 1000,
+      "supervised_tokens": 3350,
+      "tokens": 25451
+    },
+    "birth_year/validation_fact_first": {
+      "directional_records": 0,
+      "format": "fact_first",
+      "max_input_length": 47,
+      "max_target_length": 16,
+      "qa_records": 1000,
+      "records": 1000,
+      "supervised_tokens": 14700,
+      "tokens": 43801
+    },
+    "city_employer/train_direct": {
+      "directional_records": 0,
+      "format": "direct",
+      "max_input_length": 40,
+      "max_target_length": 12,
+      "qa_records": 5000,
+      "records": 5000,
+      "supervised_tokens": 45284,
+      "tokens": 175865
+    },
+    "city_employer/train_fact_first": {
+      "directional_records": 0,
+      "format": "fact_first",
+      "max_input_length": 74,
+      "max_target_length": 33,
+      "qa_records": 5000,
+      "records": 5000,
+      "supervised_tokens": 135568,
+      "tokens": 336149
+    },
+    "city_employer/validation_direct": {
+      "directional_records": 0,
+      "format": "direct",
+      "max_input_length": 39,
+      "max_target_length": 12,
+      "qa_records": 1000,
+      "records": 1000,
+      "supervised_tokens": 9104,
+      "tokens": 35205
+    },
+    "city_employer/validation_fact_first": {
+      "directional_records": 0,
+      "format": "fact_first",
+      "max_input_length": 74,
+      "max_target_length": 33,
+      "qa_records": 1000,
+      "records": 1000,
+      "supervised_tokens": 27208,
+      "tokens": 67309
+    },
+    "employer_city/train_direct": {
+      "directional_records": 0,
+      "format": "direct",
+      "max_input_length": 40,
+      "max_target_length": 12,
+      "qa_records": 5000,
+      "records": 5000,
+      "supervised_tokens": 45284,
+      "tokens": 175865
+    },
+    "employer_city/train_fact_first": {
+      "directional_records": 0,
+      "format": "fact_first",
+      "max_input_length": 74,
+      "max_target_length": 33,
+      "qa_records": 5000,
+      "records": 5000,
+      "supervised_tokens": 135568,
+      "tokens": 336149
+    },
+    "employer_city/validation_direct": {
+      "directional_records": 0,
+      "format": "direct",
+      "max_input_length": 39,
+      "max_target_length": 12,
+      "qa_records": 1000,
+      "records": 1000,
+      "supervised_tokens": 9104,
+      "tokens": 35205
+    },
+    "employer_city/validation_fact_first": {
+      "directional_records": 0,
+      "format": "fact_first",
+      "max_input_length": 74,
+      "max_target_length": 33,
+      "qa_records": 1000,
+      "records": 1000,
+      "supervised_tokens": 27208,
+      "tokens": 67309
+    },
+    "inverse_forward/train_direct": {
+      "directional_records": 6000,
+      "format": "direct",
+      "max_input_length": 58,
+      "max_target_length": 47,
+      "qa_records": 5000,
+      "records": 11000,
+      "supervised_tokens": 269115,
+      "tokens": 513480
+    },
+    "inverse_forward/validation_direct": {
+      "directional_records": 0,
+      "format": "direct",
+      "max_input_length": 56,
+      "max_target_length": 7,
+      "qa_records": 1000,
+      "records": 1000,
+      "supervised_tokens": 5101,
+      "tokens": 51588
+    },
+    "inverse_reverse/train_direct": {
+      "directional_records": 6000,
+      "format": "direct",
+      "max_input_length": 58,
+      "max_target_length": 47,
+      "qa_records": 5000,
+      "records": 11000,
+      "supervised_tokens": 269115,
+      "tokens": 513480
+    },
+    "inverse_reverse/validation_direct": {
+      "directional_records": 0,
+      "format": "direct",
+      "max_input_length": 56,
+      "max_target_length": 7,
+      "qa_records": 1000,
+      "records": 1000,
+      "supervised_tokens": 5101,
+      "tokens": 51588
+    }
+  },
+  "inverse_direction_token_multisets_equal": true,
+  "inverse_unique_keys": 10000,
+  "source_sha256": {
+    "data/generated/manipulation_pilot/manifest.json": "d8bfa53e24bbe623619d2af16a94fa1311b3014dcf36e2393fa896c84ed8ead1",
+    "data/generated/manipulation_pilot/rules.json": "49e431f0acf2461ecff4ca93bba7242bfef1ab1a55dbeeae5d976bb9e59ce4ae",
+    "data/generated/manipulation_pilot/source_entities.jsonl": "f259cab22c56a1020d8d2e1974586e392fbeecc0e96437572e7ed8429934f0ae",
+    "data/generated/manipulation_pilot/source_splits.json": "168446dd7827d3f9180439c72d8bab47af63c6636ba26c77211d6f97cb665a46"
+  },
+  "status": "passed",
+  "test_derivatives_created": false,
+  "test_evaluated": false,
+  "tokenizer_sha256": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e",
+  "truncation": false,
+  "validation_directional_records_explicit": true,
+  "version": 1
+}

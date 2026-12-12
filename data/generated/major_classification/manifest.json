@@ -1,0 +1,82 @@
+{
+  "files": {
+    "report.json": {
+      "bytes": 3337,
+      "sha256": "fc6bb32f98d550e108c52dc105998f043c90a49e754c9aca1d40df36e4ef6f68"
+    },
+    "train.jsonl": {
+      "bytes": 3284168,
+      "sha256": "ed61bbafe4fe4455084e3895895a1671db72fae40ff0798f3684fcc6ef1a339d"
+    },
+    "train_direct.loss_start.bin": {
+      "bytes": 20000,
+      "sha256": "04af3b08064167aa1eec3d006860fdb89ff131f26611c94d66bee8f15a54dde4"
+    },
+    "train_direct.offsets.bin": {
+      "bytes": 40008,
+      "sha256": "40c499ebe9f6835d4e1043cd77efdf2190ea04f5d7a06c6bda44b0123c70ac02"
+    },
+    "train_direct.tokens.bin": {
+      "bytes": 291162,
+      "sha256": "ac4e08e15320dec7b222ed00b98194663ec96dc2fd8629c387863f684202f857"
+    },
+    "train_fact_first.loss_start.bin": {
+      "bytes": 20000,
+      "sha256": "bf8a3328dc98909b02e8af727831ba2d54bf4f2c4101829859e33974c875c25e"
+    },
+    "train_fact_first.offsets.bin": {
+      "bytes": 40008,
+      "sha256": "50da09f70d76761497bf387011a6b635c1d902bfe4bbeebc4d76297d0832c5c7"
+    },
+    "train_fact_first.tokens.bin": {
+      "bytes": 528480,
+      "sha256": "bc0fa81d10392c84d34c7b46d219bf89c07996e2e8776c48fd8d4eab144ffe1e"
+    },
+    "validation.jsonl": {
+      "bytes": 656557,
+      "sha256": "3bce20e6c5c86afaaa05c846b37dbb0855fc4a47d9291d9126070db1a84e34bf"
+    },
+    "validation_direct.loss_start.bin": {
+      "bytes": 4000,
+      "sha256": "8f9aea21d4d67d949e35534fe41da7158f5a54621536ac871aef1f8dce99689e"
+    },
+    "validation_direct.offsets.bin": {
+      "bytes": 8008,
+      "sha256": "bf5f1e3c5d0f8e102987c768f4a499ba9e6b8734375151a4caa3b8d27a0f563f"
+    },
+    "validation_direct.tokens.bin": {
+      "bytes": 58202,
+      "sha256": "a698bfee8181aebf410f1f5855c4d41d9369760b0ec1f0cd6669eca5f0953e40"
+    },
+    "validation_fact_first.loss_start.bin": {
+      "bytes": 4000,
+      "sha256": "2507165b46f0925680341262e513d6c4663fb58dc84ea55daa3420c580d7dced"
+    },
+    "validation_fact_first.offsets.bin": {
+      "bytes": 8008,
+      "sha256": "be697af229898122fdd4b4a3a21cd9efa7b20dc41dc162f3c22783f303b6d6e7"
+    },
+    "validation_fact_first.tokens.bin": {
+      "bytes": 105656,
+      "sha256": "b49d843153090e32a213b739a90ab891c5ff92a0d58f820e40875f47dca50d02"
+    }
+  },
+  "source_sha256": {
+    "data/generated/manipulation_pilot/classification_train.jsonl": "16695f68651fb83ec8a9df995289cd2ddec27e2d5d9ba347e806171103e3223c",
+    "data/generated/manipulation_pilot/classification_validation.jsonl": "46f3b48fefacde6d51f8196fa021bca3c4bc02a296c3889878e673f5b23a1651",
+    "data/generated/manipulation_pilot/rules.json": "49e431f0acf2461ecff4ca93bba7242bfef1ab1a55dbeeae5d976bb9e59ce4ae",
+    "data/generated/manipulation_pilot/source_entities.jsonl": "f259cab22c56a1020d8d2e1974586e392fbeecc0e96437572e7ed8429934f0ae",
+    "data/generated/manipulation_pilot/source_splits.json": "168446dd7827d3f9180439c72d8bab47af63c6636ba26c77211d6f97cb665a46",
+    "data/generated/tokenized_pilot/classification_train_direct.loss_start.bin": "f5f2539a9774f552989b9f7e6fb5ae75e1bc55c392d1abdd59abb5afc9d64530",
+    "data/generated/tokenized_pilot/classification_train_direct.offsets.bin": "3e7a04a2261aef977ed881d04a3eb98e53d9e12a81b3b6f121655f2bc000777d",
+    "data/generated/tokenized_pilot/classification_train_direct.tokens.bin": "f87d768996aad7c48e8e25c7d570342481c3051b5902857f40a7371de2bea05d",
+    "data/generated/tokenized_pilot/classification_validation_direct.loss_start.bin": "5f93fcce5b8ca97629a0d273f5f5d69cc049d857f9aed560e5f85beb582e1e88",
+    "data/generated/tokenized_pilot/classification_validation_direct.offsets.bin": "1cb69683de6a01bd7f10bc0edf685e72ffaaf134f2d25af42b1886083d418bff",
+    "data/generated/tokenized_pilot/classification_validation_direct.tokens.bin": "8a9db793ace3099b15a5fe6d056460dbf386eee0e3367bf754a25b0deef8a657",
+    "data/generated/tokenized_pilot/report.json": "4f25d0e30afea085b754d75f6a8ad91230637a44e70c50b0a92b06d13ec4fb2f",
+    "data/generated/tokenized_pilot/tokenizer.json": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e"
+  },
+  "task": "major_score_mod5",
+  "tokenizer_sha256": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e",
+  "version": 1
+}

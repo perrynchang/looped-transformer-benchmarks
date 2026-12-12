@@ -1,0 +1,3 @@
+numpy>=1.24
+# Install the PyTorch build appropriate for the local machine or Yale cluster.
+torch>=2.1

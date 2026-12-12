@@ -1,0 +1,252 @@
+"""Fresh, resumable mixed BIO/QA pretraining; historical trainers stay unchanged."""
+import argparse
+from contextlib import nullcontext
+import csv
+import fcntl
+import hashlib
+import json
+import math
+from pathlib import Path
+import random
+import time
+
+import numpy as np
+import torch
+from torch.nn import functional as F
+
+from bios.dataset import sha256
+from bios.loop_model import LoopConfig, LoopGPT2RoPE, architecture_counts
+from experiments.architecture_runtime import configure_runtime
+from experiments.architecture_study import atomic_json, reconcile_metrics
+from experiments.evaluate import verify_file
+from experiments.mixed_data import PackedTrainingStream, ORDER_SEEDS, SOURCE_ORDER
+
+TOKENS = Path('data/generated/tokenized_pilot')
+CONFIG = Path('configs/scaling_plan.json')
+PROTOCOL = 'docs/MIXED_TRAINING_PILOT_PROTOCOL.md'
+STEPS = 37384
+MILESTONES = (0, 3739, 11215, STEPS)
+REPORT_HASH = '4f25d0e30afea085b754d75f6a8ad91230637a44e70c50b0a92b06d13ec4fb2f'
+SOURCES = ('bios/model.py', 'bios/loop_model.py', 'bios/dataset.py', 'experiments/mixed_data.py',
+           'experiments/mixed_train.py', 'experiments/architecture_runtime.py',
+           'experiments/architecture_study.py', 'experiments/evaluate.py',
+           'experiments/run_state.py', PROTOCOL)
+
+
+def atomic_save(path, value):
+    temp = path.with_suffix('.tmp')
+    torch.save(value, temp)
+    temp.replace(path)
+
+
+def learning_rate(update, steps=STEPS):
+    if not 1 <= update <= steps:
+        raise ValueError('Update outside schedule')
+    if update <= 1000:
+        return .001 * update / 1000
+    return .0001 + .5 * (.001 - .0001) * (1 + math.cos(math.pi * (update-1000) / (steps-1000)))
+
+
+def read_config(path):
+    m = json.loads(path.read_text())['model']
+    fixed = dict(architecture='gpt2_style_rope', activation='gelu_new',
+                 normalization='pre_layer_norm', linear_bias=True,
+                 layer_norm_bias=True, output_bias=False)
+    if any(m.get(k) != v for k, v in fixed.items()):
+        raise ValueError('Unsupported model configuration')
+    config = LoopConfig(**{k: m[k] for k in ('vocab_size', 'd_model', 'n_heads',
+        'mlp_ratio', 'context_length', 'rope_theta', 'layer_norm_eps', 'tie_word_embeddings', 'dropout')},
+        n_layers=4, repetitions=1)
+    config.validate()
+    return config
+
+
+def token_files(root):
+    return [root / n for n in ('report.json', 'tokenizer.json', 'manifest.json')] + [
+        root / f'{group}.{suffix}.bin' for group in ORDER_SEEDS for suffix in ('tokens', 'offsets')]
+
+
+def make_contract(args, config, runtime):
+    manifest = json.loads((args.tokens / 'manifest.json').read_text())
+    for path in token_files(args.tokens):
+        if path.name != 'manifest.json':
+            verify_file(args.tokens, manifest, path.name)
+    report = json.loads((args.tokens / 'report.json').read_text())
+    if report['vocab_size'] != config.vocab_size or report['eos_id'] != config.vocab_size - 1:
+        raise ValueError('Tokenizer/model mismatch')
+    return dict(phase='mixed', architecture='vanilla_4', seed=101, steps=args.steps,
+        batch_size=args.batch_size, sequence_length=args.sequence_length,
+        source_order=list(SOURCE_ORDER), order_seeds=ORDER_SEEDS,
+        groups=list(ORDER_SEEDS), objective='all_next_tokens', smoke=args.smoke,
+        runtime=runtime, device_type=args.device, torch_version=str(torch.__version__),
+        config_sha256=sha256(args.config), model_config=config.__dict__,
+        data_hashes={p.name: sha256(p) for p in token_files(args.tokens)},
+        source_text_sha256={g: report['groups'][g]['source_sha256'] for g in ORDER_SEEDS},
+        source_manifest_sha256=report['source_manifests']['bio'],
+        implementation_sha256={p: sha256(Path(p)) for p in SOURCES},
+        optimizer=dict(lr=.001, min_lr=.0001, warmup_updates=1000,
+                       betas=[.9, .95], eps=1e-6, weight_decay=.1, clip=1.))
+
+
+def accumulated_backward(model, batches, total_tokens, device):
+    """One token-weighted loss over all microbatches; no optimizer step here."""
+    losses = {g: 0. for g in ORDER_SEEDS}
+    counts = {g: 0 for g in ORDER_SEEDS}
+    for group, x, y in batches:
+        amp = torch.autocast('cuda', dtype=torch.bfloat16) if device == 'cuda' else nullcontext()
+        with amp:
+            logits = model(x)
+            loss = F.cross_entropy(logits.reshape(-1, model.config.vocab_size), y.reshape(-1), reduction='sum')
+        if not torch.isfinite(loss):
+            raise ValueError('Nonfinite loss')
+        (loss / total_tokens).backward()
+        losses[group] += float(loss.detach())
+        counts[group] += y.numel()
+    if sum(counts.values()) != total_tokens:
+        raise ValueError('Accumulated token denominator mismatch')
+    return losses, counts
+
+
+def train(args):
+    runtime = configure_runtime()
+    torch.set_num_threads(4)
+    if (not 0 <= args.stop_at <= args.steps or min(args.steps, args.batch_size,
+            args.sequence_length, args.save_every) < 1 or args.save_every > 500):
+        raise ValueError('Invalid training budget')
+    config = read_config(args.config)
+    if args.sequence_length > config.context_length:
+        raise ValueError('Context too short')
+    if args.device == 'cuda' and not torch.cuda.is_bf16_supported():
+        raise ValueError('BF16 is required on CUDA')
+    if not args.smoke and (args.tokens != TOKENS or args.config != CONFIG
+            or config != LoopConfig() or sha256(args.tokens/'report.json') != REPORT_HASH
+            or args.steps != STEPS or args.batch_size != 4 or args.sequence_length != 512
+            or args.device != 'cuda'):
+        raise ValueError('Research run differs from fixed protocol')
+    contract = make_contract(args, config, runtime)
+    # Lock lives beside output, so an initial failure cannot legitimize nonempty output.
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    with args.output.with_suffix('.lock').open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        return _train_locked(args, config, contract)
+
+
+def _train_locked(args, config, contract):
+    args.output.mkdir(exist_ok=True)
+    if not args.resume and any(args.output.iterdir()):
+        raise ValueError('Choose fresh output or resume')
+    checkpoint = args.output/'checkpoint.pt'
+    torch.manual_seed(101)
+    random.seed(101)
+    model = LoopGPT2RoPE(config).to(args.device)
+    optimizer = torch.optim.AdamW(model.parameters(), lr=.001, betas=(.9, .95), eps=1e-6, weight_decay=.1)
+    streams = {g: PackedTrainingStream(args.tokens, g) for g in ORDER_SEEDS}
+    rngs = {g: np.random.default_rng(101) for g in ORDER_SEEDS}
+    chains = {g: bytes(32) for g in ORDER_SEEDS}
+    tokens_seen = {g: 0 for g in ORDER_SEEDS}
+    step = 0
+    if args.resume:
+        state = torch.load(checkpoint, map_location=args.device, weights_only=False)
+        if state['training_contract'] != contract or state['model_config'] != config.__dict__:
+            raise ValueError('Resume contract changed')
+        if state['step'] > args.stop_at:
+            raise ValueError('Cannot rewind checkpoint')
+        model.load_state_dict(state['model'], strict=True)
+        optimizer.load_state_dict(state['optimizer'])
+        step = state['step']
+        for g in ORDER_SEEDS:
+            rngs[g].bit_generator.state = state['numpy_rngs'][g]
+            chains[g] = bytes.fromhex(state['sample_chains'][g])
+        tokens_seen = state['tokens_seen']
+        expected = {g: step * SOURCE_ORDER.count(g) * args.batch_size * args.sequence_length for g in ORDER_SEEDS}
+        if tokens_seen != expected:
+            raise ValueError('Checkpoint token counters disagree')
+        random.setstate(state['python_rng'])
+        torch.set_rng_state(state['torch_rng'].cpu())
+        if args.device == 'cuda':
+            torch.cuda.set_rng_state_all([s.cpu() for s in state['cuda_rng']])
+        reconcile_metrics(args.output, step)
+    counts = architecture_counts(config)
+    atomic_json(args.output/'run.json', dict(training_contract=contract, parameter_counts=counts))
+
+    def save():
+        atomic_save(checkpoint, dict(phase='mixed', step=step, model=model.state_dict(),
+            model_config=config.__dict__, optimizer=optimizer.state_dict(), training_contract=contract,
+            parameter_counts=counts, token_report_sha256=contract['data_hashes']['report.json'],
+            tokens_seen=tokens_seen, sample_chains={g: chains[g].hex() for g in ORDER_SEEDS},
+            numpy_rngs={g: rngs[g].bit_generator.state for g in ORDER_SEEDS},
+            python_rng=random.getstate(), torch_rng=torch.get_rng_state(),
+            cuda_rng=torch.cuda.get_rng_state_all() if args.device == 'cuda' else None))
+
+    def batches():
+        for group in SOURCE_ORDER:
+            x, y, starts = streams[group].batch(args.batch_size, args.sequence_length, args.device, rngs[group])
+            chains[group] = hashlib.sha256(chains[group] + starts.astype('<i8').tobytes()).digest()
+            yield group, x, y
+
+    fields = ['step', 'learning_rate', 'loss', 'bio_loss', 'qa_loss', 'bio_tokens', 'qa_tokens',
+              'bio_tokens_seen', 'qa_tokens_seen', 'bio_sample_sha256', 'qa_sample_sha256', 'update_seconds']
+    logpath = args.output/'metrics.csv'
+    header = not logpath.exists()
+    model.train()
+    if args.device == 'cuda':
+        torch.cuda.reset_peak_memory_stats()
+    total_tokens = len(SOURCE_ORDER) * args.batch_size * args.sequence_length
+    timings = []
+    with logpath.open('a', newline='') as log:
+        writer = csv.DictWriter(log, fieldnames=fields)
+        if header:
+            writer.writeheader()
+        for target in range(step + 1, args.stop_at + 1):
+            start = time.perf_counter()
+            lr = learning_rate(target, args.steps)
+            for group in optimizer.param_groups:
+                group['lr'] = lr
+            optimizer.zero_grad(set_to_none=True)
+            losses, ntokens = accumulated_backward(model, batches(), total_tokens, args.device)
+            torch.nn.utils.clip_grad_norm_(model.parameters(), 1., error_if_nonfinite=True)
+            optimizer.step()
+            if args.device == 'cuda':
+                torch.cuda.synchronize()
+            seconds = time.perf_counter() - start
+            timings.append(seconds)
+            step = target
+            for g in ORDER_SEEDS:
+                tokens_seen[g] += ntokens[g]
+            record = dict(step=step, learning_rate=lr, loss=sum(losses.values()) / total_tokens,
+                bio_loss=losses['biographies']/ntokens['biographies'], qa_loss=losses['qa_train']/ntokens['qa_train'],
+                bio_tokens=ntokens['biographies'], qa_tokens=ntokens['qa_train'],
+                bio_tokens_seen=tokens_seen['biographies'], qa_tokens_seen=tokens_seen['qa_train'],
+                bio_sample_sha256=chains['biographies'].hex(), qa_sample_sha256=chains['qa_train'].hex(),
+                update_seconds=seconds)
+            writer.writerow(record)
+            log.flush()
+            if step == 1 or step % 100 == 0 or step == args.stop_at:
+                print(json.dumps(record), flush=True)
+            if step % args.save_every == 0:
+                save()
+    save()
+    atomic_json(args.output/'segment.json', dict(stop=step, updates=len(timings), update_seconds=timings,
+        peak_cuda_allocated_bytes=torch.cuda.max_memory_allocated() if args.device == 'cuda' else None,
+        peak_cuda_reserved_bytes=torch.cuda.max_memory_reserved() if args.device == 'cuda' else None))
+    return checkpoint
+
+
+def parse_args():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--output', type=Path, required=True)
+    p.add_argument('--tokens', type=Path, default=TOKENS)
+    p.add_argument('--config', type=Path, default=CONFIG)
+    p.add_argument('--steps', type=int, default=STEPS)
+    p.add_argument('--stop-at', type=int, default=STEPS)
+    p.add_argument('--batch-size', type=int, default=4)
+    p.add_argument('--sequence-length', type=int, default=512)
+    p.add_argument('--save-every', type=int, default=500)
+    p.add_argument('--device', choices=('cpu', 'cuda'), default='cuda')
+    p.add_argument('--resume', action='store_true')
+    p.add_argument('--smoke', action='store_true', help='Software checks only; never accepted as research checkpoints')
+    return p.parse_args()
+
+
+if __name__ == '__main__':
+    train(parse_args())

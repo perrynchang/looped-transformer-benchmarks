@@ -1,0 +1,512 @@
+{"answer": "2208", "example_id": "train:1:0", "first_seen_update": 1, "n": 2, "numbers": [2099, 109]}
+{"answer": "2930", "example_id": "train:1:1", "first_seen_update": 1, "n": 2, "numbers": [1975, 955]}
+{"answer": "2789", "example_id": "train:1:2", "first_seen_update": 1, "n": 2, "numbers": [1948, 841]}
+{"answer": "2353", "example_id": "train:1:3", "first_seen_update": 1, "n": 2, "numbers": [1939, 414]}
+{"answer": "2237", "example_id": "train:1:4", "first_seen_update": 1, "n": 2, "numbers": [2091, 146]}
+{"answer": "2967", "example_id": "train:1:5", "first_seen_update": 1, "n": 2, "numbers": [2006, 961]}
+{"answer": "2925", "example_id": "train:1:6", "first_seen_update": 1, "n": 2, "numbers": [1967, 958]}
+{"answer": "2950", "example_id": "train:1:7", "first_seen_update": 1, "n": 2, "numbers": [2095, 855]}
+{"answer": "2530", "example_id": "train:1:8", "first_seen_update": 1, "n": 2, "numbers": [1913, 617]}
+{"answer": "2494", "example_id": "train:1:9", "first_seen_update": 1, "n": 2, "numbers": [1908, 586]}
+{"answer": "2511", "example_id": "train:1:10", "first_seen_update": 1, "n": 2, "numbers": [1909, 602]}
+{"answer": "2521", "example_id": "train:1:11", "first_seen_update": 1, "n": 2, "numbers": [2003, 518]}
+{"answer": "2351", "example_id": "train:1:12", "first_seen_update": 1, "n": 2, "numbers": [2002, 349]}
+{"answer": "2685", "example_id": "train:1:13", "first_seen_update": 1, "n": 2, "numbers": [2028, 657]}
+{"answer": "2659", "example_id": "train:1:14", "first_seen_update": 1, "n": 2, "numbers": [1988, 671]}
+{"answer": "2101", "example_id": "train:1:15", "first_seen_update": 1, "n": 2, "numbers": [1971, 130]}
+{"answer": "2572", "example_id": "train:1:16", "first_seen_update": 1, "n": 2, "numbers": [1911, 661]}
+{"answer": "2891", "example_id": "train:1:17", "first_seen_update": 1, "n": 2, "numbers": [1977, 914]}
+{"answer": "2042", "example_id": "train:1:18", "first_seen_update": 1, "n": 2, "numbers": [1975, 67]}
+{"answer": "2021", "example_id": "train:1:19", "first_seen_update": 1, "n": 2, "numbers": [1948, 73]}
+{"answer": "2367", "example_id": "train:1:20", "first_seen_update": 1, "n": 2, "numbers": [2080, 287]}
+{"answer": "2818", "example_id": "train:1:21", "first_seen_update": 1, "n": 2, "numbers": [2014, 804]}
+{"answer": "2363", "example_id": "train:1:22", "first_seen_update": 1, "n": 2, "numbers": [2041, 322]}
+{"answer": "2484", "example_id": "train:1:23", "first_seen_update": 1, "n": 2, "numbers": [1909, 575]}
+{"answer": "1949", "example_id": "train:1:24", "first_seen_update": 1, "n": 2, "numbers": [1940, 9]}
+{"answer": "2514", "example_id": "train:1:25", "first_seen_update": 1, "n": 2, "numbers": [1930, 584]}
+{"answer": "2390", "example_id": "train:1:26", "first_seen_update": 1, "n": 2, "numbers": [1914, 476]}
+{"answer": "2087", "example_id": "train:1:27", "first_seen_update": 1, "n": 2, "numbers": [1901, 186]}
+{"answer": "2868", "example_id": "train:1:28", "first_seen_update": 1, "n": 2, "numbers": [1949, 919]}
+{"answer": "2330", "example_id": "train:1:29", "first_seen_update": 1, "n": 2, "numbers": [2072, 258]}
+{"answer": "2390", "example_id": "train:1:30", "first_seen_update": 1, "n": 2, "numbers": [2082, 308]}
+{"answer": "2908", "example_id": "train:1:31", "first_seen_update": 1, "n": 2, "numbers": [1944, 964]}
+{"answer": "2010", "example_id": "train:1:32", "first_seen_update": 1, "n": 2, "numbers": [2007, 3]}
+{"answer": "2630", "example_id": "train:1:33", "first_seen_update": 1, "n": 2, "numbers": [1955, 675]}
+{"answer": "2865", "example_id": "train:1:34", "first_seen_update": 1, "n": 2, "numbers": [1961, 904]}
+{"answer": "2134", "example_id": "train:1:35", "first_seen_update": 1, "n": 2, "numbers": [2022, 112]}
+{"answer": "2884", "example_id": "train:1:36", "first_seen_update": 1, "n": 2, "numbers": [2059, 825]}
+{"answer": "2931", "example_id": "train:1:37", "first_seen_update": 1, "n": 2, "numbers": [2036, 895]}
+{"answer": "2069", "example_id": "train:1:38", "first_seen_update": 1, "n": 2, "numbers": [2017, 52]}
+{"answer": "2192", "example_id": "train:1:39", "first_seen_update": 1, "n": 2, "numbers": [2060, 132]}
+{"answer": "2859", "example_id": "train:1:40", "first_seen_update": 1, "n": 2, "numbers": [1982, 877]}
+{"answer": "2359", "example_id": "train:1:41", "first_seen_update": 1, "n": 2, "numbers": [1954, 405]}
+{"answer": "2465", "example_id": "train:1:42", "first_seen_update": 1, "n": 2, "numbers": [1966, 499]}
+{"answer": "2708", "example_id": "train:1:43", "first_seen_update": 1, "n": 2, "numbers": [1948, 760]}
+{"answer": "2458", "example_id": "train:1:44", "first_seen_update": 1, "n": 2, "numbers": [2028, 430]}
+{"answer": "2266", "example_id": "train:1:45", "first_seen_update": 1, "n": 2, "numbers": [1923, 343]}
+{"answer": "2833", "example_id": "train:1:46", "first_seen_update": 1, "n": 2, "numbers": [1915, 918]}
+{"answer": "2147", "example_id": "train:1:47", "first_seen_update": 1, "n": 2, "numbers": [2037, 110]}
+{"answer": "2337", "example_id": "train:1:48", "first_seen_update": 1, "n": 2, "numbers": [1978, 359]}
+{"answer": "2230", "example_id": "train:1:49", "first_seen_update": 1, "n": 2, "numbers": [2089, 141]}
+{"answer": "2704", "example_id": "train:1:50", "first_seen_update": 1, "n": 2, "numbers": [1984, 720]}
+{"answer": "2674", "example_id": "train:1:51", "first_seen_update": 1, "n": 2, "numbers": [1989, 685]}
+{"answer": "2631", "example_id": "train:1:52", "first_seen_update": 1, "n": 2, "numbers": [2052, 579]}
+{"answer": "2408", "example_id": "train:1:53", "first_seen_update": 1, "n": 2, "numbers": [2019, 389]}
+{"answer": "2426", "example_id": "train:1:54", "first_seen_update": 1, "n": 2, "numbers": [1993, 433]}
+{"answer": "2874", "example_id": "train:1:55", "first_seen_update": 1, "n": 2, "numbers": [1920, 954]}
+{"answer": "2472", "example_id": "train:1:56", "first_seen_update": 1, "n": 2, "numbers": [2023, 449]}
+{"answer": "1936", "example_id": "train:1:57", "first_seen_update": 1, "n": 2, "numbers": [1911, 25]}
+{"answer": "2284", "example_id": "train:1:58", "first_seen_update": 1, "n": 2, "numbers": [2013, 271]}
+{"answer": "2927", "example_id": "train:1:59", "first_seen_update": 1, "n": 2, "numbers": [1967, 960]}
+{"answer": "2465", "example_id": "train:1:60", "first_seen_update": 1, "n": 2, "numbers": [2054, 411]}
+{"answer": "2938", "example_id": "train:1:61", "first_seen_update": 1, "n": 2, "numbers": [1973, 965]}
+{"answer": "2049", "example_id": "train:1:62", "first_seen_update": 1, "n": 2, "numbers": [1980, 69]}
+{"answer": "2327", "example_id": "train:1:63", "first_seen_update": 1, "n": 2, "numbers": [2094, 233]}
+{"answer": "2402", "example_id": "train:1:64", "first_seen_update": 1, "n": 2, "numbers": [1905, 497]}
+{"answer": "2003", "example_id": "train:1:65", "first_seen_update": 1, "n": 2, "numbers": [1984, 19]}
+{"answer": "2164", "example_id": "train:1:66", "first_seen_update": 1, "n": 2, "numbers": [1938, 226]}
+{"answer": "2692", "example_id": "train:1:67", "first_seen_update": 1, "n": 2, "numbers": [2070, 622]}
+{"answer": "2757", "example_id": "train:1:68", "first_seen_update": 1, "n": 2, "numbers": [2067, 690]}
+{"answer": "2435", "example_id": "train:1:69", "first_seen_update": 1, "n": 2, "numbers": [1937, 498]}
+{"answer": "2103", "example_id": "train:1:70", "first_seen_update": 1, "n": 2, "numbers": [2062, 41]}
+{"answer": "2950", "example_id": "train:1:71", "first_seen_update": 1, "n": 2, "numbers": [2058, 892]}
+{"answer": "2542", "example_id": "train:1:72", "first_seen_update": 1, "n": 2, "numbers": [2011, 531]}
+{"answer": "2592", "example_id": "train:1:73", "first_seen_update": 1, "n": 2, "numbers": [2062, 530]}
+{"answer": "2739", "example_id": "train:1:74", "first_seen_update": 1, "n": 2, "numbers": [2080, 659]}
+{"answer": "2474", "example_id": "train:1:75", "first_seen_update": 1, "n": 2, "numbers": [2050, 424]}
+{"answer": "2879", "example_id": "train:1:76", "first_seen_update": 1, "n": 2, "numbers": [1972, 907]}
+{"answer": "2815", "example_id": "train:1:77", "first_seen_update": 1, "n": 2, "numbers": [2024, 791]}
+{"answer": "2839", "example_id": "train:1:78", "first_seen_update": 1, "n": 2, "numbers": [1919, 920]}
+{"answer": "2754", "example_id": "train:1:79", "first_seen_update": 1, "n": 2, "numbers": [2064, 690]}
+{"answer": "2762", "example_id": "train:1:80", "first_seen_update": 1, "n": 2, "numbers": [2018, 744]}
+{"answer": "3032", "example_id": "train:1:81", "first_seen_update": 1, "n": 2, "numbers": [2053, 979]}
+{"answer": "2218", "example_id": "train:1:82", "first_seen_update": 1, "n": 2, "numbers": [2024, 194]}
+{"answer": "2960", "example_id": "train:1:83", "first_seen_update": 1, "n": 2, "numbers": [1982, 978]}
+{"answer": "2748", "example_id": "train:1:84", "first_seen_update": 1, "n": 2, "numbers": [2091, 657]}
+{"answer": "2680", "example_id": "train:1:85", "first_seen_update": 1, "n": 2, "numbers": [1976, 704]}
+{"answer": "2882", "example_id": "train:1:86", "first_seen_update": 1, "n": 2, "numbers": [1911, 971]}
+{"answer": "2888", "example_id": "train:1:87", "first_seen_update": 1, "n": 2, "numbers": [2093, 795]}
+{"answer": "2161", "example_id": "train:1:88", "first_seen_update": 1, "n": 2, "numbers": [2084, 77]}
+{"answer": "2529", "example_id": "train:1:89", "first_seen_update": 1, "n": 2, "numbers": [2005, 524]}
+{"answer": "2563", "example_id": "train:1:90", "first_seen_update": 1, "n": 2, "numbers": [2020, 543]}
+{"answer": "2943", "example_id": "train:1:91", "first_seen_update": 1, "n": 2, "numbers": [1966, 977]}
+{"answer": "2499", "example_id": "train:1:92", "first_seen_update": 1, "n": 2, "numbers": [1906, 593]}
+{"answer": "2966", "example_id": "train:1:93", "first_seen_update": 1, "n": 2, "numbers": [2077, 889]}
+{"answer": "2708", "example_id": "train:1:94", "first_seen_update": 1, "n": 2, "numbers": [1988, 720]}
+{"answer": "2524", "example_id": "train:1:95", "first_seen_update": 1, "n": 2, "numbers": [1905, 619]}
+{"answer": "2914", "example_id": "train:1:96", "first_seen_update": 1, "n": 2, "numbers": [2066, 848]}
+{"answer": "2061", "example_id": "train:1:97", "first_seen_update": 1, "n": 2, "numbers": [1933, 128]}
+{"answer": "2419", "example_id": "train:1:98", "first_seen_update": 1, "n": 2, "numbers": [2014, 405]}
+{"answer": "2934", "example_id": "train:1:99", "first_seen_update": 1, "n": 2, "numbers": [1982, 952]}
+{"answer": "2790", "example_id": "train:1:100", "first_seen_update": 1, "n": 2, "numbers": [2020, 770]}
+{"answer": "2649", "example_id": "train:1:101", "first_seen_update": 1, "n": 2, "numbers": [2018, 631]}
+{"answer": "2507", "example_id": "train:1:102", "first_seen_update": 1, "n": 2, "numbers": [2075, 432]}
+{"answer": "2646", "example_id": "train:1:103", "first_seen_update": 1, "n": 2, "numbers": [1962, 684]}
+{"answer": "2424", "example_id": "train:1:104", "first_seen_update": 1, "n": 2, "numbers": [1982, 442]}
+{"answer": "2248", "example_id": "train:1:105", "first_seen_update": 1, "n": 2, "numbers": [2070, 178]}
+{"answer": "2501", "example_id": "train:1:106", "first_seen_update": 1, "n": 2, "numbers": [2014, 487]}
+{"answer": "2629", "example_id": "train:1:107", "first_seen_update": 1, "n": 2, "numbers": [1908, 721]}
+{"answer": "2685", "example_id": "train:1:108", "first_seen_update": 1, "n": 2, "numbers": [1911, 774]}
+{"answer": "2553", "example_id": "train:1:109", "first_seen_update": 1, "n": 2, "numbers": [1966, 587]}
+{"answer": "2853", "example_id": "train:1:110", "first_seen_update": 1, "n": 2, "numbers": [1962, 891]}
+{"answer": "2062", "example_id": "train:1:111", "first_seen_update": 1, "n": 2, "numbers": [2049, 13]}
+{"answer": "2908", "example_id": "train:1:112", "first_seen_update": 1, "n": 2, "numbers": [1977, 931]}
+{"answer": "2746", "example_id": "train:1:113", "first_seen_update": 1, "n": 2, "numbers": [1982, 764]}
+{"answer": "2823", "example_id": "train:1:114", "first_seen_update": 1, "n": 2, "numbers": [1907, 916]}
+{"answer": "2733", "example_id": "train:1:115", "first_seen_update": 1, "n": 2, "numbers": [2077, 656]}
+{"answer": "2607", "example_id": "train:1:116", "first_seen_update": 1, "n": 2, "numbers": [2049, 558]}
+{"answer": "2273", "example_id": "train:1:117", "first_seen_update": 1, "n": 2, "numbers": [1952, 321]}
+{"answer": "2392", "example_id": "train:1:118", "first_seen_update": 1, "n": 2, "numbers": [2045, 347]}
+{"answer": "2390", "example_id": "train:1:119", "first_seen_update": 1, "n": 2, "numbers": [2051, 339]}
+{"answer": "2115", "example_id": "train:1:120", "first_seen_update": 1, "n": 2, "numbers": [2058, 57]}
+{"answer": "2051", "example_id": "train:1:121", "first_seen_update": 1, "n": 2, "numbers": [2026, 25]}
+{"answer": "2559", "example_id": "train:1:122", "first_seen_update": 1, "n": 2, "numbers": [1970, 589]}
+{"answer": "2319", "example_id": "train:1:123", "first_seen_update": 1, "n": 2, "numbers": [1977, 342]}
+{"answer": "2373", "example_id": "train:1:124", "first_seen_update": 1, "n": 2, "numbers": [2036, 337]}
+{"answer": "2882", "example_id": "train:1:125", "first_seen_update": 1, "n": 2, "numbers": [2090, 792]}
+{"answer": "2996", "example_id": "train:1:126", "first_seen_update": 1, "n": 2, "numbers": [2070, 926]}
+{"answer": "2447", "example_id": "train:1:127", "first_seen_update": 1, "n": 2, "numbers": [1996, 451]}
+{"answer": "2243", "example_id": "train:1:128", "first_seen_update": 1, "n": 2, "numbers": [1963, 280]}
+{"answer": "2850", "example_id": "train:1:129", "first_seen_update": 1, "n": 2, "numbers": [1941, 909]}
+{"answer": "2261", "example_id": "train:1:130", "first_seen_update": 1, "n": 2, "numbers": [1942, 319]}
+{"answer": "2730", "example_id": "train:1:131", "first_seen_update": 1, "n": 2, "numbers": [2011, 719]}
+{"answer": "2866", "example_id": "train:1:132", "first_seen_update": 1, "n": 2, "numbers": [1945, 921]}
+{"answer": "2160", "example_id": "train:1:133", "first_seen_update": 1, "n": 2, "numbers": [1917, 243]}
+{"answer": "2550", "example_id": "train:1:134", "first_seen_update": 1, "n": 2, "numbers": [2058, 492]}
+{"answer": "2154", "example_id": "train:1:135", "first_seen_update": 1, "n": 2, "numbers": [2084, 70]}
+{"answer": "2456", "example_id": "train:1:136", "first_seen_update": 1, "n": 2, "numbers": [1951, 505]}
+{"answer": "2113", "example_id": "train:1:137", "first_seen_update": 1, "n": 2, "numbers": [1929, 184]}
+{"answer": "2166", "example_id": "train:1:138", "first_seen_update": 1, "n": 2, "numbers": [1900, 266]}
+{"answer": "2317", "example_id": "train:1:139", "first_seen_update": 1, "n": 2, "numbers": [2009, 308]}
+{"answer": "2141", "example_id": "train:1:140", "first_seen_update": 1, "n": 2, "numbers": [1966, 175]}
+{"answer": "2983", "example_id": "train:1:141", "first_seen_update": 1, "n": 2, "numbers": [1984, 999]}
+{"answer": "2590", "example_id": "train:1:142", "first_seen_update": 1, "n": 2, "numbers": [1933, 657]}
+{"answer": "2975", "example_id": "train:1:143", "first_seen_update": 1, "n": 2, "numbers": [2025, 950]}
+{"answer": "2814", "example_id": "train:1:144", "first_seen_update": 1, "n": 2, "numbers": [2004, 810]}
+{"answer": "2788", "example_id": "train:1:145", "first_seen_update": 1, "n": 2, "numbers": [2083, 705]}
+{"answer": "2334", "example_id": "train:1:146", "first_seen_update": 1, "n": 2, "numbers": [2075, 259]}
+{"answer": "2486", "example_id": "train:1:147", "first_seen_update": 1, "n": 2, "numbers": [2053, 433]}
+{"answer": "2647", "example_id": "train:1:148", "first_seen_update": 1, "n": 2, "numbers": [2074, 573]}
+{"answer": "2583", "example_id": "train:1:149", "first_seen_update": 1, "n": 2, "numbers": [1925, 658]}
+{"answer": "2158", "example_id": "train:1:150", "first_seen_update": 1, "n": 2, "numbers": [1950, 208]}
+{"answer": "3063", "example_id": "train:1:151", "first_seen_update": 1, "n": 2, "numbers": [2099, 964]}
+{"answer": "2634", "example_id": "train:1:152", "first_seen_update": 1, "n": 2, "numbers": [2064, 570]}
+{"answer": "2386", "example_id": "train:1:153", "first_seen_update": 1, "n": 2, "numbers": [2055, 331]}
+{"answer": "2919", "example_id": "train:1:154", "first_seen_update": 1, "n": 2, "numbers": [1927, 992]}
+{"answer": "3023", "example_id": "train:1:155", "first_seen_update": 1, "n": 2, "numbers": [2096, 927]}
+{"answer": "2647", "example_id": "train:1:156", "first_seen_update": 1, "n": 2, "numbers": [1909, 738]}
+{"answer": "2860", "example_id": "train:1:157", "first_seen_update": 1, "n": 2, "numbers": [2097, 763]}
+{"answer": "2832", "example_id": "train:1:158", "first_seen_update": 1, "n": 2, "numbers": [2094, 738]}
+{"answer": "2726", "example_id": "train:1:159", "first_seen_update": 1, "n": 2, "numbers": [1924, 802]}
+{"answer": "2061", "example_id": "train:1:160", "first_seen_update": 1, "n": 2, "numbers": [1929, 132]}
+{"answer": "2344", "example_id": "train:1:161", "first_seen_update": 1, "n": 2, "numbers": [2098, 246]}
+{"answer": "2816", "example_id": "train:1:162", "first_seen_update": 1, "n": 2, "numbers": [2007, 809]}
+{"answer": "2785", "example_id": "train:1:163", "first_seen_update": 1, "n": 2, "numbers": [1995, 790]}
+{"answer": "2807", "example_id": "train:1:164", "first_seen_update": 1, "n": 2, "numbers": [2065, 742]}
+{"answer": "2751", "example_id": "train:1:165", "first_seen_update": 1, "n": 2, "numbers": [2081, 670]}
+{"answer": "2689", "example_id": "train:1:166", "first_seen_update": 1, "n": 2, "numbers": [1988, 701]}
+{"answer": "3040", "example_id": "train:1:167", "first_seen_update": 1, "n": 2, "numbers": [2095, 945]}
+{"answer": "2519", "example_id": "train:1:168", "first_seen_update": 1, "n": 2, "numbers": [1900, 619]}
+{"answer": "2455", "example_id": "train:1:169", "first_seen_update": 1, "n": 2, "numbers": [1946, 509]}
+{"answer": "2266", "example_id": "train:1:170", "first_seen_update": 1, "n": 2, "numbers": [2094, 172]}
+{"answer": "2218", "example_id": "train:1:171", "first_seen_update": 1, "n": 2, "numbers": [2000, 218]}
+{"answer": "2873", "example_id": "train:1:172", "first_seen_update": 1, "n": 2, "numbers": [1910, 963]}
+{"answer": "3079", "example_id": "train:1:173", "first_seen_update": 1, "n": 2, "numbers": [2081, 998]}
+{"answer": "2632", "example_id": "train:1:174", "first_seen_update": 1, "n": 2, "numbers": [1930, 702]}
+{"answer": "2415", "example_id": "train:1:175", "first_seen_update": 1, "n": 2, "numbers": [2006, 409]}
+{"answer": "2583", "example_id": "train:1:176", "first_seen_update": 1, "n": 2, "numbers": [2025, 558]}
+{"answer": "3022", "example_id": "train:1:177", "first_seen_update": 1, "n": 2, "numbers": [2072, 950]}
+{"answer": "2069", "example_id": "train:1:178", "first_seen_update": 1, "n": 2, "numbers": [1903, 166]}
+{"answer": "2042", "example_id": "train:1:179", "first_seen_update": 1, "n": 2, "numbers": [1926, 116]}
+{"answer": "2879", "example_id": "train:1:180", "first_seen_update": 1, "n": 2, "numbers": [2089, 790]}
+{"answer": "2959", "example_id": "train:1:181", "first_seen_update": 1, "n": 2, "numbers": [2097, 862]}
+{"answer": "2355", "example_id": "train:1:182", "first_seen_update": 1, "n": 2, "numbers": [2061, 294]}
+{"answer": "2887", "example_id": "train:1:183", "first_seen_update": 1, "n": 2, "numbers": [2090, 797]}
+{"answer": "2026", "example_id": "train:1:184", "first_seen_update": 1, "n": 2, "numbers": [1909, 117]}
+{"answer": "2377", "example_id": "train:1:185", "first_seen_update": 1, "n": 2, "numbers": [1962, 415]}
+{"answer": "2892", "example_id": "train:1:186", "first_seen_update": 1, "n": 2, "numbers": [2099, 793]}
+{"answer": "2604", "example_id": "train:1:187", "first_seen_update": 1, "n": 2, "numbers": [1998, 606]}
+{"answer": "2173", "example_id": "train:1:188", "first_seen_update": 1, "n": 2, "numbers": [2023, 150]}
+{"answer": "2668", "example_id": "train:1:189", "first_seen_update": 1, "n": 2, "numbers": [1947, 721]}
+{"answer": "3059", "example_id": "train:1:190", "first_seen_update": 1, "n": 2, "numbers": [2061, 998]}
+{"answer": "2944", "example_id": "train:1:191", "first_seen_update": 1, "n": 2, "numbers": [2047, 897]}
+{"answer": "2550", "example_id": "train:1:192", "first_seen_update": 1, "n": 2, "numbers": [2038, 512]}
+{"answer": "2458", "example_id": "train:1:193", "first_seen_update": 1, "n": 2, "numbers": [1959, 499]}
+{"answer": "2100", "example_id": "train:1:194", "first_seen_update": 1, "n": 2, "numbers": [2061, 39]}
+{"answer": "2434", "example_id": "train:1:195", "first_seen_update": 1, "n": 2, "numbers": [2051, 383]}
+{"answer": "2382", "example_id": "train:1:196", "first_seen_update": 1, "n": 2, "numbers": [1941, 441]}
+{"answer": "2566", "example_id": "train:1:197", "first_seen_update": 1, "n": 2, "numbers": [1995, 571]}
+{"answer": "2108", "example_id": "train:1:198", "first_seen_update": 1, "n": 2, "numbers": [2068, 40]}
+{"answer": "2884", "example_id": "train:1:199", "first_seen_update": 1, "n": 2, "numbers": [2011, 873]}
+{"answer": "2209", "example_id": "train:1:200", "first_seen_update": 1, "n": 2, "numbers": [1988, 221]}
+{"answer": "2295", "example_id": "train:1:201", "first_seen_update": 1, "n": 2, "numbers": [1974, 321]}
+{"answer": "2402", "example_id": "train:1:202", "first_seen_update": 1, "n": 2, "numbers": [2061, 341]}
+{"answer": "2210", "example_id": "train:1:203", "first_seen_update": 1, "n": 2, "numbers": [1993, 217]}
+{"answer": "2755", "example_id": "train:1:204", "first_seen_update": 1, "n": 2, "numbers": [2047, 708]}
+{"answer": "2783", "example_id": "train:1:205", "first_seen_update": 1, "n": 2, "numbers": [2051, 732]}
+{"answer": "2912", "example_id": "train:1:206", "first_seen_update": 1, "n": 2, "numbers": [2087, 825]}
+{"answer": "2925", "example_id": "train:1:207", "first_seen_update": 1, "n": 2, "numbers": [2018, 907]}
+{"answer": "2126", "example_id": "train:1:208", "first_seen_update": 1, "n": 2, "numbers": [1916, 210]}
+{"answer": "2367", "example_id": "train:1:209", "first_seen_update": 1, "n": 2, "numbers": [2012, 355]}
+{"answer": "2705", "example_id": "train:1:210", "first_seen_update": 1, "n": 2, "numbers": [1951, 754]}
+{"answer": "2458", "example_id": "train:1:211", "first_seen_update": 1, "n": 2, "numbers": [1954, 504]}
+{"answer": "2069", "example_id": "train:1:212", "first_seen_update": 1, "n": 2, "numbers": [2021, 48]}
+{"answer": "2896", "example_id": "train:1:213", "first_seen_update": 1, "n": 2, "numbers": [1981, 915]}
+{"answer": "2030", "example_id": "train:1:214", "first_seen_update": 1, "n": 2, "numbers": [1971, 59]}
+{"answer": "2844", "example_id": "train:1:215", "first_seen_update": 1, "n": 2, "numbers": [1932, 912]}
+{"answer": "2303", "example_id": "train:1:216", "first_seen_update": 1, "n": 2, "numbers": [1931, 372]}
+{"answer": "2253", "example_id": "train:1:217", "first_seen_update": 1, "n": 2, "numbers": [2092, 161]}
+{"answer": "2718", "example_id": "train:1:218", "first_seen_update": 1, "n": 2, "numbers": [2055, 663]}
+{"answer": "2714", "example_id": "train:1:219", "first_seen_update": 1, "n": 2, "numbers": [2039, 675]}
+{"answer": "2479", "example_id": "train:1:220", "first_seen_update": 1, "n": 2, "numbers": [1995, 484]}
+{"answer": "2337", "example_id": "train:1:221", "first_seen_update": 1, "n": 2, "numbers": [1904, 433]}
+{"answer": "2774", "example_id": "train:1:222", "first_seen_update": 1, "n": 2, "numbers": [1978, 796]}
+{"answer": "2186", "example_id": "train:1:223", "first_seen_update": 1, "n": 2, "numbers": [1943, 243]}
+{"answer": "2790", "example_id": "train:1:224", "first_seen_update": 1, "n": 2, "numbers": [2099, 691]}
+{"answer": "2900", "example_id": "train:1:225", "first_seen_update": 1, "n": 2, "numbers": [1983, 917]}
+{"answer": "2026", "example_id": "train:1:226", "first_seen_update": 1, "n": 2, "numbers": [2010, 16]}
+{"answer": "2813", "example_id": "train:1:227", "first_seen_update": 1, "n": 2, "numbers": [1978, 835]}
+{"answer": "2763", "example_id": "train:1:228", "first_seen_update": 1, "n": 2, "numbers": [1904, 859]}
+{"answer": "3017", "example_id": "train:1:229", "first_seen_update": 1, "n": 2, "numbers": [2089, 928]}
+{"answer": "2329", "example_id": "train:1:230", "first_seen_update": 1, "n": 2, "numbers": [2031, 298]}
+{"answer": "2164", "example_id": "train:1:231", "first_seen_update": 1, "n": 2, "numbers": [2015, 149]}
+{"answer": "2062", "example_id": "train:1:232", "first_seen_update": 1, "n": 2, "numbers": [2050, 12]}
+{"answer": "2317", "example_id": "train:1:233", "first_seen_update": 1, "n": 2, "numbers": [2043, 274]}
+{"answer": "2312", "example_id": "train:1:234", "first_seen_update": 1, "n": 2, "numbers": [1915, 397]}
+{"answer": "2410", "example_id": "train:1:235", "first_seen_update": 1, "n": 2, "numbers": [1976, 434]}
+{"answer": "2452", "example_id": "train:1:236", "first_seen_update": 1, "n": 2, "numbers": [2051, 401]}
+{"answer": "2099", "example_id": "train:1:237", "first_seen_update": 1, "n": 2, "numbers": [2015, 84]}
+{"answer": "2402", "example_id": "train:1:238", "first_seen_update": 1, "n": 2, "numbers": [1956, 446]}
+{"answer": "2499", "example_id": "train:1:239", "first_seen_update": 1, "n": 2, "numbers": [2049, 450]}
+{"answer": "2022", "example_id": "train:1:240", "first_seen_update": 1, "n": 2, "numbers": [1955, 67]}
+{"answer": "2390", "example_id": "train:1:241", "first_seen_update": 1, "n": 2, "numbers": [2025, 365]}
+{"answer": "2321", "example_id": "train:1:242", "first_seen_update": 1, "n": 2, "numbers": [1981, 340]}
+{"answer": "2386", "example_id": "train:1:243", "first_seen_update": 1, "n": 2, "numbers": [2034, 352]}
+{"answer": "2395", "example_id": "train:1:244", "first_seen_update": 1, "n": 2, "numbers": [1920, 475]}
+{"answer": "2493", "example_id": "train:1:245", "first_seen_update": 1, "n": 2, "numbers": [1913, 580]}
+{"answer": "2444", "example_id": "train:1:246", "first_seen_update": 1, "n": 2, "numbers": [1961, 483]}
+{"answer": "2747", "example_id": "train:1:247", "first_seen_update": 1, "n": 2, "numbers": [2006, 741]}
+{"answer": "2205", "example_id": "train:1:248", "first_seen_update": 1, "n": 2, "numbers": [2070, 135]}
+{"answer": "1996", "example_id": "train:1:249", "first_seen_update": 1, "n": 2, "numbers": [1902, 94]}
+{"answer": "2965", "example_id": "train:1:250", "first_seen_update": 1, "n": 2, "numbers": [1968, 997]}
+{"answer": "2372", "example_id": "train:1:251", "first_seen_update": 1, "n": 2, "numbers": [1901, 471]}
+{"answer": "2653", "example_id": "train:1:252", "first_seen_update": 1, "n": 2, "numbers": [1926, 727]}
+{"answer": "2094", "example_id": "train:1:253", "first_seen_update": 1, "n": 2, "numbers": [2008, 86]}
+{"answer": "2402", "example_id": "train:1:254", "first_seen_update": 1, "n": 2, "numbers": [1985, 417]}
+{"answer": "2653", "example_id": "train:1:255", "first_seen_update": 1, "n": 2, "numbers": [1932, 721]}
+{"answer": "2274", "example_id": "train:10001:0", "first_seen_update": 10001, "n": 2, "numbers": [1925, 349]}
+{"answer": "2724", "example_id": "train:10001:1", "first_seen_update": 10001, "n": 4, "numbers": [1932, 241, 275, 276]}
+{"answer": "4120", "example_id": "train:10001:2", "first_seen_update": 10001, "n": 4, "numbers": [2068, 399, 787, 866]}
+{"answer": "1999", "example_id": "train:10001:3", "first_seen_update": 10001, "n": 2, "numbers": [1922, 77]}
+{"answer": "5222", "example_id": "train:10001:4", "first_seen_update": 10001, "n": 8, "numbers": [2028, 216, 520, 206, 900, 570, 548, 234]}
+{"answer": "2392", "example_id": "train:10001:5", "first_seen_update": 10001, "n": 2, "numbers": [1960, 432]}
+{"answer": "3093", "example_id": "train:10001:6", "first_seen_update": 10001, "n": 4, "numbers": [1970, 166, 800, 157]}
+{"answer": "5854", "example_id": "train:10001:7", "first_seen_update": 10001, "n": 8, "numbers": [1921, 888, 65, 764, 470, 316, 824, 606]}
+{"answer": "2632", "example_id": "train:10001:8", "first_seen_update": 10001, "n": 2, "numbers": [2079, 553]}
+{"answer": "2231", "example_id": "train:10001:9", "first_seen_update": 10001, "n": 2, "numbers": [1996, 235]}
+{"answer": "6280", "example_id": "train:10001:10", "first_seen_update": 10001, "n": 8, "numbers": [1910, 889, 355, 776, 900, 797, 453, 200]}
+{"answer": "2442", "example_id": "train:10001:11", "first_seen_update": 10001, "n": 2, "numbers": [1941, 501]}
+{"answer": "2536", "example_id": "train:10001:12", "first_seen_update": 10001, "n": 2, "numbers": [1919, 617]}
+{"answer": "2169", "example_id": "train:10001:13", "first_seen_update": 10001, "n": 2, "numbers": [1971, 198]}
+{"answer": "6531", "example_id": "train:10001:14", "first_seen_update": 10001, "n": 8, "numbers": [2092, 603, 393, 759, 663, 367, 905, 749]}
+{"answer": "3214", "example_id": "train:10001:15", "first_seen_update": 10001, "n": 4, "numbers": [2063, 418, 570, 163]}
+{"answer": "2222", "example_id": "train:10001:16", "first_seen_update": 10001, "n": 2, "numbers": [2072, 150]}
+{"answer": "3631", "example_id": "train:10001:17", "first_seen_update": 10001, "n": 4, "numbers": [2044, 879, 635, 73]}
+{"answer": "2671", "example_id": "train:10001:18", "first_seen_update": 10001, "n": 2, "numbers": [1981, 690]}
+{"answer": "2148", "example_id": "train:10001:19", "first_seen_update": 10001, "n": 2, "numbers": [2012, 136]}
+{"answer": "2959", "example_id": "train:10001:20", "first_seen_update": 10001, "n": 4, "numbers": [1958, 215, 124, 662]}
+{"answer": "2872", "example_id": "train:10001:21", "first_seen_update": 10001, "n": 2, "numbers": [1981, 891]}
+{"answer": "2520", "example_id": "train:10001:22", "first_seen_update": 10001, "n": 2, "numbers": [2036, 484]}
+{"answer": "2099", "example_id": "train:10001:23", "first_seen_update": 10001, "n": 2, "numbers": [2097, 2]}
+{"answer": "5532", "example_id": "train:10001:24", "first_seen_update": 10001, "n": 8, "numbers": [1974, 375, 674, 464, 390, 463, 792, 400]}
+{"answer": "4163", "example_id": "train:10001:25", "first_seen_update": 10001, "n": 8, "numbers": [1991, 12, 118, 179, 125, 718, 63, 957]}
+{"answer": "6226", "example_id": "train:10001:26", "first_seen_update": 10001, "n": 8, "numbers": [1958, 801, 690, 882, 396, 203, 528, 768]}
+{"answer": "6229", "example_id": "train:10001:27", "first_seen_update": 10001, "n": 8, "numbers": [2079, 826, 659, 236, 610, 652, 168, 999]}
+{"answer": "2548", "example_id": "train:10001:28", "first_seen_update": 10001, "n": 2, "numbers": [1961, 587]}
+{"answer": "3356", "example_id": "train:10001:29", "first_seen_update": 10001, "n": 4, "numbers": [2081, 559, 219, 497]}
+{"answer": "3195", "example_id": "train:10001:30", "first_seen_update": 10001, "n": 4, "numbers": [1972, 279, 528, 416]}
+{"answer": "3293", "example_id": "train:10001:31", "first_seen_update": 10001, "n": 4, "numbers": [1924, 503, 789, 77]}
+{"answer": "3606", "example_id": "train:10001:32", "first_seen_update": 10001, "n": 4, "numbers": [2010, 340, 706, 550]}
+{"answer": "5827", "example_id": "train:10001:33", "first_seen_update": 10001, "n": 8, "numbers": [1954, 239, 786, 717, 243, 824, 454, 610]}
+{"answer": "2534", "example_id": "train:10001:34", "first_seen_update": 10001, "n": 4, "numbers": [1938, 184, 219, 193]}
+{"answer": "2334", "example_id": "train:10001:35", "first_seen_update": 10001, "n": 2, "numbers": [1916, 418]}
+{"answer": "3543", "example_id": "train:10001:36", "first_seen_update": 10001, "n": 4, "numbers": [1900, 784, 37, 822]}
+{"answer": "3845", "example_id": "train:10001:37", "first_seen_update": 10001, "n": 4, "numbers": [1972, 542, 823, 508]}
+{"answer": "2851", "example_id": "train:10001:38", "first_seen_update": 10001, "n": 2, "numbers": [1956, 895]}
+{"answer": "3101", "example_id": "train:10001:39", "first_seen_update": 10001, "n": 4, "numbers": [2071, 71, 27, 932]}
+{"answer": "2827", "example_id": "train:10001:40", "first_seen_update": 10001, "n": 4, "numbers": [1993, 504, 39, 291]}
+{"answer": "2562", "example_id": "train:10001:41", "first_seen_update": 10001, "n": 2, "numbers": [1960, 602]}
+{"answer": "4433", "example_id": "train:10001:42", "first_seen_update": 10001, "n": 4, "numbers": [2083, 770, 679, 901]}
+{"answer": "2989", "example_id": "train:10001:43", "first_seen_update": 10001, "n": 2, "numbers": [2053, 936]}
+{"answer": "4394", "example_id": "train:10001:44", "first_seen_update": 10001, "n": 4, "numbers": [1942, 984, 810, 658]}
+{"answer": "3068", "example_id": "train:10001:45", "first_seen_update": 10001, "n": 4, "numbers": [1904, 40, 398, 726]}
+{"answer": "2588", "example_id": "train:10001:46", "first_seen_update": 10001, "n": 2, "numbers": [1990, 598]}
+{"answer": "4064", "example_id": "train:10001:47", "first_seen_update": 10001, "n": 4, "numbers": [1903, 615, 555, 991]}
+{"answer": "3500", "example_id": "train:10001:48", "first_seen_update": 10001, "n": 4, "numbers": [2072, 101, 544, 783]}
+{"answer": "4060", "example_id": "train:10001:49", "first_seen_update": 10001, "n": 4, "numbers": [2028, 574, 623, 835]}
+{"answer": "5670", "example_id": "train:10001:50", "first_seen_update": 10001, "n": 8, "numbers": [1961, 47, 892, 591, 121, 646, 639, 773]}
+{"answer": "5639", "example_id": "train:10001:51", "first_seen_update": 10001, "n": 8, "numbers": [2022, 936, 743, 657, 158, 267, 545, 311]}
+{"answer": "2001", "example_id": "train:10001:52", "first_seen_update": 10001, "n": 2, "numbers": [1947, 54]}
+{"answer": "4079", "example_id": "train:10001:53", "first_seen_update": 10001, "n": 8, "numbers": [1987, 153, 109, 481, 339, 341, 517, 152]}
+{"answer": "4470", "example_id": "train:10001:54", "first_seen_update": 10001, "n": 8, "numbers": [1982, 298, 725, 12, 842, 347, 263, 1]}
+{"answer": "3006", "example_id": "train:10001:55", "first_seen_update": 10001, "n": 4, "numbers": [2071, 506, 407, 22]}
+{"answer": "2759", "example_id": "train:10001:56", "first_seen_update": 10001, "n": 4, "numbers": [2063, 258, 316, 122]}
+{"answer": "2986", "example_id": "train:10001:57", "first_seen_update": 10001, "n": 2, "numbers": [2000, 986]}
+{"answer": "2149", "example_id": "train:10001:58", "first_seen_update": 10001, "n": 2, "numbers": [2094, 55]}
+{"answer": "2970", "example_id": "train:10001:59", "first_seen_update": 10001, "n": 2, "numbers": [1974, 996]}
+{"answer": "2728", "example_id": "train:10001:60", "first_seen_update": 10001, "n": 2, "numbers": [1913, 815]}
+{"answer": "2340", "example_id": "train:10001:61", "first_seen_update": 10001, "n": 4, "numbers": [2055, 111, 89, 85]}
+{"answer": "2606", "example_id": "train:10001:62", "first_seen_update": 10001, "n": 2, "numbers": [1999, 607]}
+{"answer": "2755", "example_id": "train:10001:63", "first_seen_update": 10001, "n": 2, "numbers": [1909, 846]}
+{"answer": "3552", "example_id": "train:10001:64", "first_seen_update": 10001, "n": 4, "numbers": [2011, 569, 552, 420]}
+{"answer": "5685", "example_id": "train:10001:65", "first_seen_update": 10001, "n": 8, "numbers": [1993, 647, 351, 760, 451, 559, 116, 808]}
+{"answer": "5427", "example_id": "train:10001:66", "first_seen_update": 10001, "n": 8, "numbers": [2087, 81, 652, 575, 607, 773, 583, 69]}
+{"answer": "2855", "example_id": "train:10001:67", "first_seen_update": 10001, "n": 2, "numbers": [2027, 828]}
+{"answer": "3265", "example_id": "train:10001:68", "first_seen_update": 10001, "n": 4, "numbers": [1942, 530, 675, 118]}
+{"answer": "2958", "example_id": "train:10001:69", "first_seen_update": 10001, "n": 2, "numbers": [2059, 899]}
+{"answer": "5880", "example_id": "train:10001:70", "first_seen_update": 10001, "n": 8, "numbers": [1935, 618, 912, 744, 366, 320, 962, 23]}
+{"answer": "2823", "example_id": "train:10001:71", "first_seen_update": 10001, "n": 2, "numbers": [2061, 762]}
+{"answer": "2413", "example_id": "train:10001:72", "first_seen_update": 10001, "n": 2, "numbers": [2087, 326]}
+{"answer": "3812", "example_id": "train:10001:73", "first_seen_update": 10001, "n": 4, "numbers": [2030, 738, 407, 637]}
+{"answer": "2950", "example_id": "train:10001:74", "first_seen_update": 10001, "n": 2, "numbers": [1966, 984]}
+{"answer": "5826", "example_id": "train:10001:75", "first_seen_update": 10001, "n": 8, "numbers": [2051, 216, 25, 673, 932, 891, 370, 668]}
+{"answer": "5298", "example_id": "train:10001:76", "first_seen_update": 10001, "n": 8, "numbers": [1995, 0, 759, 80, 852, 754, 621, 237]}
+{"answer": "2628", "example_id": "train:10001:77", "first_seen_update": 10001, "n": 2, "numbers": [2064, 564]}
+{"answer": "2368", "example_id": "train:10001:78", "first_seen_update": 10001, "n": 4, "numbers": [2053, 102, 180, 33]}
+{"answer": "3517", "example_id": "train:10001:79", "first_seen_update": 10001, "n": 4, "numbers": [2001, 966, 196, 354]}
+{"answer": "3588", "example_id": "train:10001:80", "first_seen_update": 10001, "n": 4, "numbers": [2057, 480, 689, 362]}
+{"answer": "3575", "example_id": "train:10001:81", "first_seen_update": 10001, "n": 4, "numbers": [2059, 388, 707, 421]}
+{"answer": "2800", "example_id": "train:10001:82", "first_seen_update": 10001, "n": 2, "numbers": [1919, 881]}
+{"answer": "2111", "example_id": "train:10001:83", "first_seen_update": 10001, "n": 2, "numbers": [1948, 163]}
+{"answer": "4469", "example_id": "train:10001:84", "first_seen_update": 10001, "n": 4, "numbers": [2045, 738, 771, 915]}
+{"answer": "3495", "example_id": "train:10001:85", "first_seen_update": 10001, "n": 4, "numbers": [2032, 816, 618, 29]}
+{"answer": "7002", "example_id": "train:10001:86", "first_seen_update": 10001, "n": 8, "numbers": [2069, 467, 480, 614, 950, 978, 533, 911]}
+{"answer": "2481", "example_id": "train:10001:87", "first_seen_update": 10001, "n": 2, "numbers": [2037, 444]}
+{"answer": "3854", "example_id": "train:10001:88", "first_seen_update": 10001, "n": 4, "numbers": [1980, 890, 114, 870]}
+{"answer": "4724", "example_id": "train:10001:89", "first_seen_update": 10001, "n": 8, "numbers": [2011, 153, 531, 520, 163, 926, 201, 219]}
+{"answer": "3356", "example_id": "train:10001:90", "first_seen_update": 10001, "n": 4, "numbers": [1925, 252, 959, 220]}
+{"answer": "3684", "example_id": "train:10001:91", "first_seen_update": 10001, "n": 4, "numbers": [2066, 892, 89, 637]}
+{"answer": "2465", "example_id": "train:10001:92", "first_seen_update": 10001, "n": 2, "numbers": [1990, 475]}
+{"answer": "4896", "example_id": "train:10001:93", "first_seen_update": 10001, "n": 8, "numbers": [2090, 797, 153, 247, 215, 478, 17, 899]}
+{"answer": "5858", "example_id": "train:10001:94", "first_seen_update": 10001, "n": 8, "numbers": [2096, 843, 421, 635, 595, 568, 435, 265]}
+{"answer": "4429", "example_id": "train:10001:95", "first_seen_update": 10001, "n": 8, "numbers": [2077, 491, 69, 20, 594, 30, 185, 963]}
+{"answer": "2819", "example_id": "train:10001:96", "first_seen_update": 10001, "n": 2, "numbers": [1956, 863]}
+{"answer": "3750", "example_id": "train:10001:97", "first_seen_update": 10001, "n": 4, "numbers": [1903, 301, 564, 982]}
+{"answer": "2000", "example_id": "train:10001:98", "first_seen_update": 10001, "n": 2, "numbers": [1945, 55]}
+{"answer": "4058", "example_id": "train:10001:99", "first_seen_update": 10001, "n": 4, "numbers": [1993, 943, 729, 393]}
+{"answer": "5212", "example_id": "train:10001:100", "first_seen_update": 10001, "n": 8, "numbers": [1940, 19, 245, 600, 253, 960, 858, 337]}
+{"answer": "3317", "example_id": "train:10001:101", "first_seen_update": 10001, "n": 4, "numbers": [1945, 628, 476, 268]}
+{"answer": "2910", "example_id": "train:10001:102", "first_seen_update": 10001, "n": 4, "numbers": [1971, 146, 357, 436]}
+{"answer": "4661", "example_id": "train:10001:103", "first_seen_update": 10001, "n": 8, "numbers": [1947, 126, 714, 303, 306, 291, 754, 220]}
+{"answer": "6134", "example_id": "train:10001:104", "first_seen_update": 10001, "n": 8, "numbers": [2071, 966, 181, 726, 680, 178, 935, 397]}
+{"answer": "2472", "example_id": "train:10001:105", "first_seen_update": 10001, "n": 2, "numbers": [2072, 400]}
+{"answer": "2244", "example_id": "train:10001:106", "first_seen_update": 10001, "n": 2, "numbers": [2041, 203]}
+{"answer": "5085", "example_id": "train:10001:107", "first_seen_update": 10001, "n": 8, "numbers": [2029, 488, 641, 576, 258, 56, 110, 927]}
+{"answer": "2841", "example_id": "train:10001:108", "first_seen_update": 10001, "n": 2, "numbers": [2017, 824]}
+{"answer": "5091", "example_id": "train:10001:109", "first_seen_update": 10001, "n": 8, "numbers": [1983, 968, 448, 333, 606, 250, 503, 0]}
+{"answer": "2583", "example_id": "train:10001:110", "first_seen_update": 10001, "n": 2, "numbers": [1932, 651]}
+{"answer": "3819", "example_id": "train:10001:111", "first_seen_update": 10001, "n": 4, "numbers": [1993, 829, 440, 557]}
+{"answer": "2578", "example_id": "train:10001:112", "first_seen_update": 10001, "n": 2, "numbers": [2048, 530]}
+{"answer": "5355", "example_id": "train:10001:113", "first_seen_update": 10001, "n": 8, "numbers": [2034, 153, 169, 700, 419, 642, 903, 335]}
+{"answer": "3341", "example_id": "train:10001:114", "first_seen_update": 10001, "n": 4, "numbers": [2047, 265, 261, 768]}
+{"answer": "5630", "example_id": "train:10001:115", "first_seen_update": 10001, "n": 8, "numbers": [2073, 352, 705, 743, 608, 471, 416, 262]}
+{"answer": "3729", "example_id": "train:10001:116", "first_seen_update": 10001, "n": 8, "numbers": [1902, 237, 224, 226, 9, 177, 504, 450]}
+{"answer": "5037", "example_id": "train:10001:117", "first_seen_update": 10001, "n": 8, "numbers": [1991, 917, 968, 202, 88, 398, 297, 176]}
+{"answer": "6879", "example_id": "train:10001:118", "first_seen_update": 10001, "n": 8, "numbers": [2017, 355, 440, 631, 768, 893, 941, 834]}
+{"answer": "3500", "example_id": "train:10001:119", "first_seen_update": 10001, "n": 4, "numbers": [1974, 273, 503, 750]}
+{"answer": "2603", "example_id": "train:10001:120", "first_seen_update": 10001, "n": 4, "numbers": [2078, 214, 112, 199]}
+{"answer": "2964", "example_id": "train:10001:121", "first_seen_update": 10001, "n": 2, "numbers": [2053, 911]}
+{"answer": "5231", "example_id": "train:10001:122", "first_seen_update": 10001, "n": 8, "numbers": [1907, 269, 811, 267, 208, 878, 379, 512]}
+{"answer": "7560", "example_id": "train:10001:123", "first_seen_update": 10001, "n": 8, "numbers": [2018, 663, 852, 441, 713, 911, 994, 968]}
+{"answer": "2319", "example_id": "train:10001:124", "first_seen_update": 10001, "n": 2, "numbers": [2092, 227]}
+{"answer": "5938", "example_id": "train:10001:125", "first_seen_update": 10001, "n": 8, "numbers": [2032, 142, 922, 395, 424, 947, 876, 200]}
+{"answer": "2600", "example_id": "train:10001:126", "first_seen_update": 10001, "n": 2, "numbers": [2084, 516]}
+{"answer": "5936", "example_id": "train:10001:127", "first_seen_update": 10001, "n": 8, "numbers": [1970, 672, 423, 518, 736, 816, 16, 785]}
+{"answer": "6403", "example_id": "train:10001:128", "first_seen_update": 10001, "n": 8, "numbers": [1968, 185, 939, 664, 921, 584, 931, 211]}
+{"answer": "5662", "example_id": "train:10001:129", "first_seen_update": 10001, "n": 8, "numbers": [1942, 99, 992, 651, 815, 128, 915, 120]}
+{"answer": "2584", "example_id": "train:10001:130", "first_seen_update": 10001, "n": 4, "numbers": [2021, 28, 160, 375]}
+{"answer": "2849", "example_id": "train:10001:131", "first_seen_update": 10001, "n": 2, "numbers": [1945, 904]}
+{"answer": "2770", "example_id": "train:10001:132", "first_seen_update": 10001, "n": 2, "numbers": [2065, 705]}
+{"answer": "2500", "example_id": "train:10001:133", "first_seen_update": 10001, "n": 2, "numbers": [2091, 409]}
+{"answer": "2687", "example_id": "train:10001:134", "first_seen_update": 10001, "n": 2, "numbers": [2012, 675]}
+{"answer": "5304", "example_id": "train:10001:135", "first_seen_update": 10001, "n": 8, "numbers": [1964, 489, 562, 729, 603, 148, 392, 417]}
+{"answer": "2350", "example_id": "train:10001:136", "first_seen_update": 10001, "n": 2, "numbers": [2085, 265]}
+{"answer": "4244", "example_id": "train:10001:137", "first_seen_update": 10001, "n": 4, "numbers": [2015, 947, 851, 431]}
+{"answer": "5702", "example_id": "train:10001:138", "first_seen_update": 10001, "n": 8, "numbers": [1934, 634, 511, 643, 232, 706, 701, 341]}
+{"answer": "3211", "example_id": "train:10001:139", "first_seen_update": 10001, "n": 4, "numbers": [2044, 189, 949, 29]}
+{"answer": "2334", "example_id": "train:10001:140", "first_seen_update": 10001, "n": 2, "numbers": [2090, 244]}
+{"answer": "4131", "example_id": "train:10001:141", "first_seen_update": 10001, "n": 4, "numbers": [1922, 416, 844, 949]}
+{"answer": "3690", "example_id": "train:10001:142", "first_seen_update": 10001, "n": 4, "numbers": [2032, 676, 143, 839]}
+{"answer": "2405", "example_id": "train:10001:143", "first_seen_update": 10001, "n": 2, "numbers": [2077, 328]}
+{"answer": "3888", "example_id": "train:10001:144", "first_seen_update": 10001, "n": 8, "numbers": [1932, 501, 21, 44, 27, 767, 508, 88]}
+{"answer": "4135", "example_id": "train:10001:145", "first_seen_update": 10001, "n": 4, "numbers": [2032, 688, 751, 664]}
+{"answer": "6591", "example_id": "train:10001:146", "first_seen_update": 10001, "n": 8, "numbers": [1992, 829, 930, 355, 741, 763, 513, 468]}
+{"answer": "2854", "example_id": "train:10001:147", "first_seen_update": 10001, "n": 2, "numbers": [2072, 782]}
+{"answer": "6166", "example_id": "train:10001:148", "first_seen_update": 10001, "n": 8, "numbers": [1974, 658, 401, 837, 356, 999, 661, 280]}
+{"answer": "5219", "example_id": "train:10001:149", "first_seen_update": 10001, "n": 8, "numbers": [1987, 815, 103, 845, 55, 250, 896, 268]}
+{"answer": "5358", "example_id": "train:10001:150", "first_seen_update": 10001, "n": 8, "numbers": [2055, 819, 906, 671, 22, 447, 144, 294]}
+{"answer": "2405", "example_id": "train:10001:151", "first_seen_update": 10001, "n": 2, "numbers": [2049, 356]}
+{"answer": "4621", "example_id": "train:10001:152", "first_seen_update": 10001, "n": 8, "numbers": [1965, 436, 41, 921, 431, 41, 572, 214]}
+{"answer": "6491", "example_id": "train:10001:153", "first_seen_update": 10001, "n": 8, "numbers": [2031, 740, 542, 471, 659, 927, 282, 839]}
+{"answer": "5680", "example_id": "train:10001:154", "first_seen_update": 10001, "n": 8, "numbers": [2004, 758, 357, 269, 922, 669, 450, 251]}
+{"answer": "4068", "example_id": "train:10001:155", "first_seen_update": 10001, "n": 4, "numbers": [1920, 752, 420, 976]}
+{"answer": "7409", "example_id": "train:10001:156", "first_seen_update": 10001, "n": 8, "numbers": [1907, 833, 908, 619, 915, 439, 867, 921]}
+{"answer": "2331", "example_id": "train:10001:157", "first_seen_update": 10001, "n": 2, "numbers": [2089, 242]}
+{"answer": "2753", "example_id": "train:10001:158", "first_seen_update": 10001, "n": 2, "numbers": [1956, 797]}
+{"answer": "4931", "example_id": "train:10001:159", "first_seen_update": 10001, "n": 8, "numbers": [2063, 491, 517, 137, 692, 58, 824, 149]}
+{"answer": "4556", "example_id": "train:10001:160", "first_seen_update": 10001, "n": 8, "numbers": [2062, 190, 60, 15, 861, 884, 341, 143]}
+{"answer": "3373", "example_id": "train:10001:161", "first_seen_update": 10001, "n": 4, "numbers": [2024, 48, 525, 776]}
+{"answer": "3222", "example_id": "train:10001:162", "first_seen_update": 10001, "n": 4, "numbers": [1931, 188, 275, 828]}
+{"answer": "5043", "example_id": "train:10001:163", "first_seen_update": 10001, "n": 8, "numbers": [1923, 331, 231, 528, 582, 39, 691, 718]}
+{"answer": "2802", "example_id": "train:10001:164", "first_seen_update": 10001, "n": 4, "numbers": [2076, 329, 208, 189]}
+{"answer": "4083", "example_id": "train:10001:165", "first_seen_update": 10001, "n": 4, "numbers": [1918, 842, 792, 531]}
+{"answer": "5834", "example_id": "train:10001:166", "first_seen_update": 10001, "n": 8, "numbers": [2088, 823, 120, 398, 727, 76, 615, 987]}
+{"answer": "5312", "example_id": "train:10001:167", "first_seen_update": 10001, "n": 8, "numbers": [2001, 601, 583, 169, 783, 315, 497, 363]}
+{"answer": "3143", "example_id": "train:10001:168", "first_seen_update": 10001, "n": 4, "numbers": [2023, 11, 286, 823]}
+{"answer": "2151", "example_id": "train:10001:169", "first_seen_update": 10001, "n": 2, "numbers": [1942, 209]}
+{"answer": "2753", "example_id": "train:10001:170", "first_seen_update": 10001, "n": 4, "numbers": [2071, 399, 46, 237]}
+{"answer": "2478", "example_id": "train:10001:171", "first_seen_update": 10001, "n": 2, "numbers": [1901, 577]}
+{"answer": "2164", "example_id": "train:10001:172", "first_seen_update": 10001, "n": 2, "numbers": [1993, 171]}
+{"answer": "2111", "example_id": "train:10001:173", "first_seen_update": 10001, "n": 2, "numbers": [2014, 97]}
+{"answer": "2595", "example_id": "train:10001:174", "first_seen_update": 10001, "n": 2, "numbers": [1910, 685]}
+{"answer": "2768", "example_id": "train:10001:175", "first_seen_update": 10001, "n": 2, "numbers": [2032, 736]}
+{"answer": "2103", "example_id": "train:10001:176", "first_seen_update": 10001, "n": 2, "numbers": [1951, 152]}
+{"answer": "5889", "example_id": "train:10001:177", "first_seen_update": 10001, "n": 8, "numbers": [2011, 733, 544, 994, 654, 61, 321, 571]}
+{"answer": "5605", "example_id": "train:10001:178", "first_seen_update": 10001, "n": 8, "numbers": [2041, 605, 311, 263, 444, 89, 953, 899]}
+{"answer": "3663", "example_id": "train:10001:179", "first_seen_update": 10001, "n": 4, "numbers": [1999, 535, 981, 148]}
+{"answer": "2204", "example_id": "train:10001:180", "first_seen_update": 10001, "n": 2, "numbers": [2057, 147]}
+{"answer": "5119", "example_id": "train:10001:181", "first_seen_update": 10001, "n": 8, "numbers": [1907, 912, 823, 31, 440, 137, 414, 455]}
+{"answer": "3859", "example_id": "train:10001:182", "first_seen_update": 10001, "n": 4, "numbers": [2038, 316, 807, 698]}
+{"answer": "6609", "example_id": "train:10001:183", "first_seen_update": 10001, "n": 8, "numbers": [1966, 792, 595, 907, 296, 668, 994, 391]}
+{"answer": "3603", "example_id": "train:10001:184", "first_seen_update": 10001, "n": 4, "numbers": [1905, 701, 410, 587]}
+{"answer": "5134", "example_id": "train:10001:185", "first_seen_update": 10001, "n": 8, "numbers": [2047, 645, 313, 179, 411, 565, 812, 162]}
+{"answer": "2693", "example_id": "train:10001:186", "first_seen_update": 10001, "n": 4, "numbers": [2056, 277, 113, 247]}
+{"answer": "3224", "example_id": "train:10001:187", "first_seen_update": 10001, "n": 4, "numbers": [2022, 122, 609, 471]}
+{"answer": "3312", "example_id": "train:10001:188", "first_seen_update": 10001, "n": 4, "numbers": [1966, 602, 313, 431]}
+{"answer": "4403", "example_id": "train:10001:189", "first_seen_update": 10001, "n": 8, "numbers": [1985, 456, 195, 340, 696, 10, 47, 674]}
+{"answer": "2843", "example_id": "train:10001:190", "first_seen_update": 10001, "n": 4, "numbers": [2040, 547, 207, 49]}
+{"answer": "2459", "example_id": "train:10001:191", "first_seen_update": 10001, "n": 4, "numbers": [2010, 116, 41, 292]}
+{"answer": "5483", "example_id": "train:10001:192", "first_seen_update": 10001, "n": 8, "numbers": [1937, 407, 681, 756, 236, 146, 961, 359]}
+{"answer": "2836", "example_id": "train:10001:193", "first_seen_update": 10001, "n": 2, "numbers": [1983, 853]}
+{"answer": "2848", "example_id": "train:10001:194", "first_seen_update": 10001, "n": 2, "numbers": [1941, 907]}
+{"answer": "3891", "example_id": "train:10001:195", "first_seen_update": 10001, "n": 4, "numbers": [1943, 957, 742, 249]}
+{"answer": "3717", "example_id": "train:10001:196", "first_seen_update": 10001, "n": 4, "numbers": [1977, 459, 836, 445]}
+{"answer": "3912", "example_id": "train:10001:197", "first_seen_update": 10001, "n": 4, "numbers": [1998, 721, 850, 343]}
+{"answer": "3652", "example_id": "train:10001:198", "first_seen_update": 10001, "n": 4, "numbers": [1950, 588, 778, 336]}
+{"answer": "4086", "example_id": "train:10001:199", "first_seen_update": 10001, "n": 8, "numbers": [1943, 268, 806, 180, 83, 318, 177, 311]}
+{"answer": "2182", "example_id": "train:10001:200", "first_seen_update": 10001, "n": 2, "numbers": [2027, 155]}
+{"answer": "2444", "example_id": "train:10001:201", "first_seen_update": 10001, "n": 2, "numbers": [2012, 432]}
+{"answer": "2880", "example_id": "train:10001:202", "first_seen_update": 10001, "n": 2, "numbers": [1998, 882]}
+{"answer": "4466", "example_id": "train:10001:203", "first_seen_update": 10001, "n": 4, "numbers": [1963, 662, 887, 954]}
+{"answer": "2764", "example_id": "train:10001:204", "first_seen_update": 10001, "n": 2, "numbers": [2061, 703]}
+{"answer": "2990", "example_id": "train:10001:205", "first_seen_update": 10001, "n": 4, "numbers": [2051, 448, 405, 86]}
+{"answer": "5419", "example_id": "train:10001:206", "first_seen_update": 10001, "n": 8, "numbers": [1964, 200, 732, 589, 108, 620, 697, 509]}
+{"answer": "2061", "example_id": "train:10001:207", "first_seen_update": 10001, "n": 2, "numbers": [1997, 64]}
+{"answer": "6088", "example_id": "train:10001:208", "first_seen_update": 10001, "n": 8, "numbers": [1937, 691, 870, 182, 193, 842, 858, 515]}
+{"answer": "5029", "example_id": "train:10001:209", "first_seen_update": 10001, "n": 8, "numbers": [2037, 617, 461, 687, 12, 162, 97, 956]}
+{"answer": "2441", "example_id": "train:10001:210", "first_seen_update": 10001, "n": 2, "numbers": [1918, 523]}
+{"answer": "4042", "example_id": "train:10001:211", "first_seen_update": 10001, "n": 4, "numbers": [2059, 877, 374, 732]}
+{"answer": "2880", "example_id": "train:10001:212", "first_seen_update": 10001, "n": 4, "numbers": [2068, 493, 85, 234]}
+{"answer": "6100", "example_id": "train:10001:213", "first_seen_update": 10001, "n": 8, "numbers": [1938, 58, 737, 846, 722, 529, 893, 377]}
+{"answer": "6410", "example_id": "train:10001:214", "first_seen_update": 10001, "n": 8, "numbers": [2058, 779, 962, 494, 825, 27, 793, 472]}
+{"answer": "2497", "example_id": "train:10001:215", "first_seen_update": 10001, "n": 4, "numbers": [1956, 36, 130, 375]}
+{"answer": "2075", "example_id": "train:10001:216", "first_seen_update": 10001, "n": 2, "numbers": [1946, 129]}
+{"answer": "2773", "example_id": "train:10001:217", "first_seen_update": 10001, "n": 2, "numbers": [2078, 695]}
+{"answer": "2058", "example_id": "train:10001:218", "first_seen_update": 10001, "n": 2, "numbers": [1974, 84]}
+{"answer": "2149", "example_id": "train:10001:219", "first_seen_update": 10001, "n": 2, "numbers": [1963, 186]}
+{"answer": "2268", "example_id": "train:10001:220", "first_seen_update": 10001, "n": 2, "numbers": [1964, 304]}
+{"answer": "2947", "example_id": "train:10001:221", "first_seen_update": 10001, "n": 2, "numbers": [1951, 996]}
+{"answer": "2775", "example_id": "train:10001:222", "first_seen_update": 10001, "n": 2, "numbers": [2003, 772]}
+{"answer": "5484", "example_id": "train:10001:223", "first_seen_update": 10001, "n": 8, "numbers": [1971, 816, 608, 381, 792, 728, 49, 139]}
+{"answer": "2281", "example_id": "train:10001:224", "first_seen_update": 10001, "n": 2, "numbers": [2054, 227]}
+{"answer": "4026", "example_id": "train:10001:225", "first_seen_update": 10001, "n": 4, "numbers": [1999, 888, 775, 364]}
+{"answer": "3059", "example_id": "train:10001:226", "first_seen_update": 10001, "n": 4, "numbers": [1911, 51, 426, 671]}
+{"answer": "2802", "example_id": "train:10001:227", "first_seen_update": 10001, "n": 2, "numbers": [2088, 714]}
+{"answer": "3769", "example_id": "train:10001:228", "first_seen_update": 10001, "n": 4, "numbers": [2065, 887, 7, 810]}
+{"answer": "2625", "example_id": "train:10001:229", "first_seen_update": 10001, "n": 2, "numbers": [2036, 589]}
+{"answer": "6298", "example_id": "train:10001:230", "first_seen_update": 10001, "n": 8, "numbers": [2053, 523, 6, 847, 474, 775, 690, 930]}
+{"answer": "6528", "example_id": "train:10001:231", "first_seen_update": 10001, "n": 8, "numbers": [2007, 783, 645, 563, 662, 902, 567, 399]}
+{"answer": "6085", "example_id": "train:10001:232", "first_seen_update": 10001, "n": 8, "numbers": [2051, 452, 606, 865, 654, 431, 393, 633]}
+{"answer": "3859", "example_id": "train:10001:233", "first_seen_update": 10001, "n": 4, "numbers": [2022, 885, 685, 267]}
+{"answer": "2112", "example_id": "train:10001:234", "first_seen_update": 10001, "n": 2, "numbers": [2045, 67]}
+{"answer": "2644", "example_id": "train:10001:235", "first_seen_update": 10001, "n": 2, "numbers": [2059, 585]}
+{"answer": "4217", "example_id": "train:10001:236", "first_seen_update": 10001, "n": 8, "numbers": [1931, 348, 81, 885, 666, 79, 53, 174]}
+{"answer": "5633", "example_id": "train:10001:237", "first_seen_update": 10001, "n": 8, "numbers": [2053, 415, 240, 281, 220, 950, 692, 782]}
+{"answer": "2566", "example_id": "train:10001:238", "first_seen_update": 10001, "n": 2, "numbers": [1983, 583]}
+{"answer": "5058", "example_id": "train:10001:239", "first_seen_update": 10001, "n": 8, "numbers": [1921, 23, 987, 414, 238, 852, 361, 262]}
+{"answer": "4671", "example_id": "train:10001:240", "first_seen_update": 10001, "n": 8, "numbers": [1908, 632, 125, 107, 636, 299, 45, 919]}
+{"answer": "3237", "example_id": "train:10001:241", "first_seen_update": 10001, "n": 4, "numbers": [1952, 301, 907, 77]}
+{"answer": "2675", "example_id": "train:10001:242", "first_seen_update": 10001, "n": 2, "numbers": [2033, 642]}
+{"answer": "6640", "example_id": "train:10001:243", "first_seen_update": 10001, "n": 8, "numbers": [1971, 996, 980, 445, 690, 586, 394, 578]}
+{"answer": "7205", "example_id": "train:10001:244", "first_seen_update": 10001, "n": 8, "numbers": [1986, 823, 806, 969, 487, 559, 849, 726]}
+{"answer": "5529", "example_id": "train:10001:245", "first_seen_update": 10001, "n": 8, "numbers": [1971, 918, 758, 173, 379, 666, 142, 522]}
+{"answer": "4159", "example_id": "train:10001:246", "first_seen_update": 10001, "n": 8, "numbers": [1954, 264, 322, 112, 68, 707, 109, 623]}
+{"answer": "6429", "example_id": "train:10001:247", "first_seen_update": 10001, "n": 8, "numbers": [2099, 791, 482, 738, 250, 761, 499, 809]}
+{"answer": "2790", "example_id": "train:10001:248", "first_seen_update": 10001, "n": 2, "numbers": [1950, 840]}
+{"answer": "4270", "example_id": "train:10001:249", "first_seen_update": 10001, "n": 4, "numbers": [1901, 908, 497, 964]}
+{"answer": "7428", "example_id": "train:10001:250", "first_seen_update": 10001, "n": 8, "numbers": [1950, 908, 916, 550, 724, 656, 881, 843]}
+{"answer": "2262", "example_id": "train:10001:251", "first_seen_update": 10001, "n": 2, "numbers": [2090, 172]}
+{"answer": "2300", "example_id": "train:10001:252", "first_seen_update": 10001, "n": 2, "numbers": [1900, 400]}
+{"answer": "2802", "example_id": "train:10001:253", "first_seen_update": 10001, "n": 2, "numbers": [1948, 854]}
+{"answer": "2403", "example_id": "train:10001:254", "first_seen_update": 10001, "n": 2, "numbers": [1930, 473]}
+{"answer": "3628", "example_id": "train:10001:255", "first_seen_update": 10001, "n": 4, "numbers": [1930, 477, 564, 657]}

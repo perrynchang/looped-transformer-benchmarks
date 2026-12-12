@@ -1,0 +1,136 @@
+{
+  "config": {
+    "fullname_every_sentence": false,
+    "num_people": 10000,
+    "permute_sentences": true,
+    "qa_train_fraction": 0.5,
+    "qa_validation_fraction": 0.1,
+    "seed": 4910,
+    "variants_per_person": 5
+  },
+  "dataset_kind": "locally_authored_bioS_style_pilot",
+  "files": {
+    "biographies.jsonl": {
+      "bytes": 46696344,
+      "sha256": "d55fdea844f1224ed8d3f916b261f6c380e1d59ec82aa815930a09516c464bb3"
+    },
+    "config.json": {
+      "bytes": 196,
+      "sha256": "508c3a60013f7f1f0c32e73dd11701d4a289d3c8b970dbb8d3fed7a09b2c55a8"
+    },
+    "employer_cities.json": {
+      "bytes": 2470,
+      "sha256": "752d51df5305a25d774ed0d38072a5d652967a9781f8772cef3d2fc46deda20a"
+    },
+    "entities.jsonl": {
+      "bytes": 3685677,
+      "sha256": "f259cab22c56a1020d8d2e1974586e392fbeecc0e96437572e7ed8429934f0ae"
+    },
+    "qa_test.jsonl": {
+      "bytes": 6580502,
+      "sha256": "c5b5b6462af28dda77ac162ef2ccc1642f492f5f8c9eca39e9c14375add833c6"
+    },
+    "qa_train.jsonl": {
+      "bytes": 8227908,
+      "sha256": "b1f7354a70b4d092282c8ce534e9f32a1d00c2d4cef446df255d0f9d7c35353b"
+    },
+    "qa_validation.jsonl": {
+      "bytes": 1644636,
+      "sha256": "c96d0227358c9635f46fa57071e9e1781b24e254d0f5dc0c5b837ecb5b558fd4"
+    },
+    "samples.md": {
+      "bytes": 3344,
+      "sha256": "8154f4289f79822dfb3a13a1111699457bebcdab45cb0b802f7e2b96a073bca5"
+    },
+    "splits.json": {
+      "bytes": 160058,
+      "sha256": "168446dd7827d3f9180439c72d8bab47af63c6636ba26c77211d6f97cb665a46"
+    },
+    "statistics.json": {
+      "bytes": 322319,
+      "sha256": "c2db5c36560d32637df461dfbcf39551f3f24c204626a1817e68dda8fa9bb74d"
+    },
+    "templates.json": {
+      "bytes": 4558,
+      "sha256": "f98dc9d08f5322dfa93992dd36e270a6905891ff72e3603f296406a451b73444"
+    },
+    "vocabulary.json": {
+      "bytes": 13827,
+      "sha256": "4d39f437ed56cfe8a188d648c4acdcebf16ccb85c5404db4ae8d4501966b986e"
+    }
+  },
+  "generator_version": "0.1.0",
+  "num_biographies": 50000,
+  "num_people": 10000,
+  "num_qa": {
+    "test": 24000,
+    "train": 30000,
+    "validation": 6000
+  },
+  "protocol": {
+    "bio_pretraining_people": "all",
+    "biography_augmentation": "independently sampled templates per variant; optional fixed permutation per variant",
+    "dependent_attribute": "company_city is a fixed function of employer",
+    "independent_attributes": [
+      "birth_date",
+      "birth_city",
+      "university",
+      "major",
+      "employer",
+      "pronoun"
+    ],
+    "model_inputs": {
+      "bio": [
+        "text"
+      ],
+      "qa_inference": [
+        "prompt"
+      ],
+      "qa_training": [
+        "prompt",
+        "completion"
+      ]
+    },
+    "qa_split_unit": "person",
+    "qa_test_interpretation": "BIO-seen, QA-unseen people; not unseen facts",
+    "randomness": "SHA-256-derived independent random.Random streams; preserve Python version and sources for replay",
+    "record_order": "person ID, then variant/attribute; shuffle records during training",
+    "spans": "zero-based, half-open Python character offsets into BIO text; NOT token offsets",
+    "tokenization": "deferred; no token IDs or EOS literals embedded in the text"
+  },
+  "python_version": "3.14.7",
+  "qa_people": {
+    "test": 4000,
+    "train": 5000,
+    "validation": 1000
+  },
+  "reference": "https://arxiv.org/html/2309.14316v3",
+  "schema_version": 1,
+  "source_sha256": {
+    "__init__.py": "b48b83d2bc08c91de0b58b38a13d0be4a02ae5f2b845c1c6795913f15ca6d8be",
+    "__main__.py": "184fa083adcc46c6262e68176e4d2ec5c1e2664a22dc03e5dc688f1ba1631cc2",
+    "dataset.py": "195b3ad2a489033d3e686fc1e574d15e0e9595b08757cea4e9cdf15d43f96df4",
+    "resources.py": "736db559db7db7c32e78667a1158bcf20fbf9d6904a7d9ef87699440ca06894e",
+    "validate.py": "6576eb8ecffb8c12fe12fcebbc39c0ab51dcc220ed9411401b5eaa9e66c34638"
+  },
+  "template_counts": {
+    "birth_city": 12,
+    "birth_date": 12,
+    "company_city": 12,
+    "employer": 12,
+    "major": 12,
+    "university": 12
+  },
+  "vocabulary_sizes": {
+    "birth_cities": 64,
+    "company_cities": 64,
+    "employers": 64,
+    "first_names": 128,
+    "last_names": 128,
+    "majors": 100,
+    "middle_names": 128,
+    "months": 12,
+    "pronouns": 3,
+    "universities": 64
+  }
+}

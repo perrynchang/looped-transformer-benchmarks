@@ -1,0 +1,497 @@
+{
+  "eos_id": 50256,
+  "eval_ids_absent_from_training": {
+    "classification_test_cot": [],
+    "classification_test_direct": [],
+    "classification_validation_cot": [],
+    "classification_validation_direct": [],
+    "comparison_test_cot": [],
+    "comparison_test_direct": [],
+    "comparison_validation_cot": [],
+    "comparison_validation_direct": [],
+    "qa_test": [],
+    "qa_validation": []
+  },
+  "groups": {
+    "biographies": {
+      "format": null,
+      "length_including_eos": {
+        "max": 74,
+        "mean": 61.24842,
+        "min": 49,
+        "p50": 61,
+        "p95": 66
+      },
+      "observed_token_ids": 1177,
+      "over_512_tokens": 0,
+      "records": 50000,
+      "source_filename": "biographies.jsonl",
+      "source_sha256": "d55fdea844f1224ed8d3f916b261f6c380e1d59ec82aa815930a09516c464bb3",
+      "tokens": 3062421
+    },
+    "classification_test_cot": {
+      "completion_length_including_eos": {
+        "max": 28,
+        "mean": 23.638916666666667,
+        "min": 21,
+        "p50": 24,
+        "p95": 26
+      },
+      "format": "cot",
+      "length_including_eos": {
+        "max": 70,
+        "mean": 57.5815,
+        "min": 53,
+        "p50": 58,
+        "p95": 62
+      },
+      "observed_token_ids": 543,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 43,
+        "mean": 33.94258333333333,
+        "min": 31,
+        "p50": 34,
+        "p95": 39
+      },
+      "records": 24000,
+      "source_filename": "classification_test.jsonl",
+      "source_sha256": "9c79fea64efd2ee0fd75835b59eb8c40c65d9e7f006735b357e296bf46c8570f",
+      "tokens": 1381956
+    },
+    "classification_test_direct": {
+      "completion_length_including_eos": {
+        "max": 3,
+        "mean": 3.0,
+        "min": 3,
+        "p50": 3,
+        "p95": 3
+      },
+      "format": "direct",
+      "length_including_eos": {
+        "max": 38,
+        "mean": 28.942583333333335,
+        "min": 26,
+        "p50": 29,
+        "p95": 34
+      },
+      "observed_token_ids": 394,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 35,
+        "mean": 25.942583333333335,
+        "min": 23,
+        "p50": 26,
+        "p95": 31
+      },
+      "records": 24000,
+      "source_filename": "classification_test.jsonl",
+      "source_sha256": "9c79fea64efd2ee0fd75835b59eb8c40c65d9e7f006735b357e296bf46c8570f",
+      "tokens": 694622
+    },
+    "classification_train_cot": {
+      "completion_length_including_eos": {
+        "max": 29,
+        "mean": 23.648766666666667,
+        "min": 21,
+        "p50": 24,
+        "p95": 26
+      },
+      "format": "cot",
+      "length_including_eos": {
+        "max": 70,
+        "mean": 57.5983,
+        "min": 53,
+        "p50": 58,
+        "p95": 62
+      },
+      "observed_token_ids": 543,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 43,
+        "mean": 33.949533333333335,
+        "min": 31,
+        "p50": 34,
+        "p95": 39
+      },
+      "records": 30000,
+      "source_filename": "classification_train.jsonl",
+      "source_sha256": "16695f68651fb83ec8a9df995289cd2ddec27e2d5d9ba347e806171103e3223c",
+      "tokens": 1727949
+    },
+    "classification_train_direct": {
+      "completion_length_including_eos": {
+        "max": 3,
+        "mean": 3.0,
+        "min": 3,
+        "p50": 3,
+        "p95": 3
+      },
+      "format": "direct",
+      "length_including_eos": {
+        "max": 38,
+        "mean": 28.949533333333335,
+        "min": 26,
+        "p50": 29,
+        "p95": 34
+      },
+      "observed_token_ids": 394,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 35,
+        "mean": 25.949533333333335,
+        "min": 23,
+        "p50": 26,
+        "p95": 31
+      },
+      "records": 30000,
+      "source_filename": "classification_train.jsonl",
+      "source_sha256": "16695f68651fb83ec8a9df995289cd2ddec27e2d5d9ba347e806171103e3223c",
+      "tokens": 868486
+    },
+    "classification_validation_cot": {
+      "completion_length_including_eos": {
+        "max": 28,
+        "mean": 23.631166666666665,
+        "min": 21,
+        "p50": 24,
+        "p95": 25
+      },
+      "format": "cot",
+      "length_including_eos": {
+        "max": 66,
+        "mean": 57.5655,
+        "min": 53,
+        "p50": 58,
+        "p95": 62
+      },
+      "observed_token_ids": 543,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 41,
+        "mean": 33.934333333333335,
+        "min": 31,
+        "p50": 34,
+        "p95": 39
+      },
+      "records": 6000,
+      "source_filename": "classification_validation.jsonl",
+      "source_sha256": "46f3b48fefacde6d51f8196fa021bca3c4bc02a296c3889878e673f5b23a1651",
+      "tokens": 345393
+    },
+    "classification_validation_direct": {
+      "completion_length_including_eos": {
+        "max": 3,
+        "mean": 3.0,
+        "min": 3,
+        "p50": 3,
+        "p95": 3
+      },
+      "format": "direct",
+      "length_including_eos": {
+        "max": 36,
+        "mean": 28.934333333333335,
+        "min": 26,
+        "p50": 29,
+        "p95": 34
+      },
+      "observed_token_ids": 394,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 33,
+        "mean": 25.934333333333335,
+        "min": 23,
+        "p50": 26,
+        "p95": 31
+      },
+      "records": 6000,
+      "source_filename": "classification_validation.jsonl",
+      "source_sha256": "46f3b48fefacde6d51f8196fa021bca3c4bc02a296c3889878e673f5b23a1651",
+      "tokens": 173606
+    },
+    "comparison_test_cot": {
+      "completion_length_including_eos": {
+        "max": 42,
+        "mean": 34.4196875,
+        "min": 32,
+        "p50": 34,
+        "p95": 38
+      },
+      "format": "cot",
+      "length_including_eos": {
+        "max": 84,
+        "mean": 74.1416875,
+        "min": 72,
+        "p50": 74,
+        "p95": 78
+      },
+      "observed_token_ids": 641,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 44,
+        "mean": 39.722,
+        "min": 38,
+        "p50": 40,
+        "p95": 41
+      },
+      "records": 32000,
+      "source_filename": "comparison_test.jsonl",
+      "source_sha256": "7f88bb8b9c81649f68e7dd638d51dfc438784896daed3ac401201546a98dfe73",
+      "tokens": 2372534
+    },
+    "comparison_test_direct": {
+      "completion_length_including_eos": {
+        "max": 4,
+        "mean": 3.236625,
+        "min": 3,
+        "p50": 3,
+        "p95": 4
+      },
+      "format": "direct",
+      "length_including_eos": {
+        "max": 40,
+        "mean": 34.958625,
+        "min": 33,
+        "p50": 35,
+        "p95": 36
+      },
+      "observed_token_ids": 487,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 36,
+        "mean": 31.722,
+        "min": 30,
+        "p50": 32,
+        "p95": 33
+      },
+      "records": 32000,
+      "source_filename": "comparison_test.jsonl",
+      "source_sha256": "7f88bb8b9c81649f68e7dd638d51dfc438784896daed3ac401201546a98dfe73",
+      "tokens": 1118676
+    },
+    "comparison_train_cot": {
+      "completion_length_including_eos": {
+        "max": 42,
+        "mean": 34.4388,
+        "min": 32,
+        "p50": 34,
+        "p95": 38
+      },
+      "format": "cot",
+      "length_including_eos": {
+        "max": 86,
+        "mean": 74.1729,
+        "min": 72,
+        "p50": 74,
+        "p95": 78
+      },
+      "observed_token_ids": 641,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 44,
+        "mean": 39.7341,
+        "min": 38,
+        "p50": 40,
+        "p95": 41
+      },
+      "records": 40000,
+      "source_filename": "comparison_train.jsonl",
+      "source_sha256": "960297a13074331d7199cc21e1b2ecadaae43d314a431141de95f450c6261bdb",
+      "tokens": 2966916
+    },
+    "comparison_train_direct": {
+      "completion_length_including_eos": {
+        "max": 4,
+        "mean": 3.236675,
+        "min": 3,
+        "p50": 3,
+        "p95": 4
+      },
+      "format": "direct",
+      "length_including_eos": {
+        "max": 40,
+        "mean": 34.970775,
+        "min": 33,
+        "p50": 35,
+        "p95": 37
+      },
+      "observed_token_ids": 487,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 36,
+        "mean": 31.7341,
+        "min": 30,
+        "p50": 32,
+        "p95": 33
+      },
+      "records": 40000,
+      "source_filename": "comparison_train.jsonl",
+      "source_sha256": "960297a13074331d7199cc21e1b2ecadaae43d314a431141de95f450c6261bdb",
+      "tokens": 1398831
+    },
+    "comparison_validation_cot": {
+      "completion_length_including_eos": {
+        "max": 41,
+        "mean": 34.395,
+        "min": 32,
+        "p50": 34,
+        "p95": 38
+      },
+      "format": "cot",
+      "length_including_eos": {
+        "max": 84,
+        "mean": 74.0925,
+        "min": 72,
+        "p50": 74,
+        "p95": 78
+      },
+      "observed_token_ids": 637,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 43,
+        "mean": 39.6975,
+        "min": 38,
+        "p50": 40,
+        "p95": 41
+      },
+      "records": 8000,
+      "source_filename": "comparison_validation.jsonl",
+      "source_sha256": "2a8f06e1534656393c69e246dc4ca932ab47eae907871f4f19a537a9fadf4b81",
+      "tokens": 592740
+    },
+    "comparison_validation_direct": {
+      "completion_length_including_eos": {
+        "max": 4,
+        "mean": 3.238625,
+        "min": 3,
+        "p50": 3,
+        "p95": 4
+      },
+      "format": "direct",
+      "length_including_eos": {
+        "max": 39,
+        "mean": 34.936125,
+        "min": 33,
+        "p50": 35,
+        "p95": 36
+      },
+      "observed_token_ids": 481,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 35,
+        "mean": 31.6975,
+        "min": 30,
+        "p50": 32,
+        "p95": 33
+      },
+      "records": 8000,
+      "source_filename": "comparison_validation.jsonl",
+      "source_sha256": "2a8f06e1534656393c69e246dc4ca932ab47eae907871f4f19a537a9fadf4b81",
+      "tokens": 279489
+    },
+    "qa_test": {
+      "completion_length_including_eos": {
+        "max": 7,
+        "mean": 5.107625,
+        "min": 3,
+        "p50": 5,
+        "p95": 7
+      },
+      "format": "qa",
+      "length_including_eos": {
+        "max": 25,
+        "mean": 18.716875,
+        "min": 16,
+        "p50": 19,
+        "p95": 21
+      },
+      "observed_token_ids": 914,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 18,
+        "mean": 13.60925,
+        "min": 12,
+        "p50": 14,
+        "p95": 15
+      },
+      "records": 24000,
+      "source_filename": "qa_test.jsonl",
+      "source_sha256": "c5b5b6462af28dda77ac162ef2ccc1642f492f5f8c9eca39e9c14375add833c6",
+      "tokens": 449205
+    },
+    "qa_train": {
+      "completion_length_including_eos": {
+        "max": 7,
+        "mean": 5.11,
+        "min": 3,
+        "p50": 5,
+        "p95": 7
+      },
+      "format": "qa",
+      "length_including_eos": {
+        "max": 24,
+        "mean": 18.7262,
+        "min": 16,
+        "p50": 19,
+        "p95": 21
+      },
+      "observed_token_ids": 914,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 18,
+        "mean": 13.6162,
+        "min": 12,
+        "p50": 14,
+        "p95": 15
+      },
+      "records": 30000,
+      "source_filename": "qa_train.jsonl",
+      "source_sha256": "b1f7354a70b4d092282c8ce534e9f32a1d00c2d4cef446df255d0f9d7c35353b",
+      "tokens": 561786
+    },
+    "qa_validation": {
+      "completion_length_including_eos": {
+        "max": 7,
+        "mean": 5.1155,
+        "min": 3,
+        "p50": 5,
+        "p95": 7
+      },
+      "format": "qa",
+      "length_including_eos": {
+        "max": 23,
+        "mean": 18.7165,
+        "min": 16,
+        "p50": 19,
+        "p95": 21
+      },
+      "observed_token_ids": 913,
+      "over_512_tokens": 0,
+      "prompt_length": {
+        "max": 16,
+        "mean": 13.601,
+        "min": 12,
+        "p50": 14,
+        "p95": 15
+      },
+      "records": 6000,
+      "source_filename": "qa_validation.jsonl",
+      "source_sha256": "c96d0227358c9635f46fa57071e9e1781b24e254d0f5dc0c5b837ecb5b558fd4",
+      "tokens": 112299
+    }
+  },
+  "loss_start_dtype": "little-endian uint32",
+  "offset_dtype": "little-endian uint64",
+  "round_trip_checked_every_record": true,
+  "schema_version": 1,
+  "source_manifests": {
+    "bio": "318afca9bd88c0884dc68de96c5501afc24e68a21fe3cdb6177a0758b66ea148",
+    "manipulation": "d8bfa53e24bbe623619d2af16a94fa1311b3014dcf36e2393fa896c84ed8ead1"
+  },
+  "token_dtype": "little-endian uint16",
+  "tokenizer": "GPT-2",
+  "tokenizers_version": "0.23.2",
+  "train_observed_token_ids": 1332,
+  "truncation": false,
+  "vocab_size": 50257
+}

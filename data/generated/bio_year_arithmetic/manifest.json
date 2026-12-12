@@ -1,0 +1,34 @@
+{
+  "files": {
+    "calibration.jsonl": {
+      "bytes": 7720523,
+      "sha256": "527fd7be2340bfd3462f635a67e9639b823dd705db79b318d56c8f485ea6c1a8"
+    },
+    "fit.jsonl": {
+      "bytes": 350112,
+      "sha256": "d64d38fdd647326001d2ae7b158410acb3e253f13ccaa41093e1882c0fd53229"
+    },
+    "qa_validation.jsonl": {
+      "bytes": 2119636,
+      "sha256": "196d796bdaa03b29be2ca3f934bb2b542ced6bbbc102d14101009152dae48170"
+    },
+    "report.json": {
+      "bytes": 6202,
+      "sha256": "43a99bb9fb430c4d32673412ab335b278e129880cb1f6dc0b4cab999a22ca372"
+    },
+    "validation.jsonl": {
+      "bytes": 30079135,
+      "sha256": "3e2d51973ceeea8890e48950d2cd6a7e416328be47773e5c3351b2b82ec872e5"
+    }
+  },
+  "source_sha256": {
+    "data/generated/bios_pilot/entities.jsonl": "f259cab22c56a1020d8d2e1974586e392fbeecc0e96437572e7ed8429934f0ae",
+    "data/generated/bios_pilot/manifest.json": "318afca9bd88c0884dc68de96c5501afc24e68a21fe3cdb6177a0758b66ea148",
+    "data/generated/bios_pilot/qa_train.jsonl": "b1f7354a70b4d092282c8ce534e9f32a1d00c2d4cef446df255d0f9d7c35353b",
+    "data/generated/bios_pilot/qa_validation.jsonl": "c96d0227358c9635f46fa57071e9e1781b24e254d0f5dc0c5b837ecb5b558fd4",
+    "data/generated/bios_pilot/splits.json": "168446dd7827d3f9180439c72d8bab47af63c6636ba26c77211d6f97cb665a46",
+    "data/generated/tokenized_pilot/manifest.json": "d794d9c66369602234082c8dd4f4a84dc9931260f0a37ed8169d665ed5084cfa",
+    "data/generated/tokenized_pilot/report.json": "4f25d0e30afea085b754d75f6a8ad91230637a44e70c50b0a92b06d13ec4fb2f",
+    "data/generated/tokenized_pilot/tokenizer.json": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e"
+  }
+}
